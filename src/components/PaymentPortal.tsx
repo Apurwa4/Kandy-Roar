@@ -125,7 +125,7 @@ export default function PaymentPortal() {
             <p className="mt-4 text-base leading-relaxed text-[#f6eedb]/80">For any payment-related questions, contact our Finance &amp; Legal team.</p>
             <div className="mt-5 space-y-4">
               {[
-                { name: "Apurwa", role: "OCVP FnL", phone: "+94 76 845 0570", href: "tel:+94768450570" },
+                { name: "Apurwa", role: "OCVP Finance", phone: "+94 76 845 0570", href: "tel:+94768450570" },
                 { name: "Pavithri", role: "LCVP FnL", phone: "+94 71 243 8918", href: "tel:+94712438918" },
               ].map((contact) => (
                 <div key={contact.href} className="rounded-xl border border-[#d4af37]/20 bg-[#110609]/40 px-4 py-3">
