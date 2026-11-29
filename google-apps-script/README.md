@@ -1,5 +1,7 @@
 # Registration confirmation emails
 
+For the separate delegate fee page, receipt uploads, local testing, and payment response sheet, see [PAYMENT-SETUP.md](PAYMENT-SETUP.md). Payment collection uses a new Apps Script project and does not change the registration webhook below.
+
 Keep your current working `doPost`, spreadsheet ID, and column order.
 
 1. Open Google Sheets → Extensions → Apps Script, using the Google account that should send confirmations.

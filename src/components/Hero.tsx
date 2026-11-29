@@ -2,6 +2,7 @@
 
 import React from "react";
 import Image from "next/image";
+import Link from "next/link";
 import { ArrowDown, Calendar, Clock, MapPin, ScrollText, ShoppingBag } from "lucide-react";
 import { useRegistrationCountdown } from "@/lib/use-registration-countdown";
 
@@ -88,6 +89,7 @@ export default function Hero({ onRegisterClick }: HeroProps) {
                 <span>{timeLeft.isLive ? "Enter the Royal Registry" : "View the Royal Registry"}</span>
                 <ArrowDown aria-hidden="true" className="h-4 w-4" />
               </button>
+              <Link href="/payments" className="mt-4 block rounded-lg py-2 text-center text-sm font-semibold text-[#fae19c] underline underline-offset-4 hover:text-white">Already registered? View payment details & submit your receipt</Link>
             </div>
 
             <div className="flex items-center justify-center gap-3 lg:justify-start">

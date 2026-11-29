@@ -2,7 +2,8 @@
 
 import React, { useState } from "react";
 import Image from "next/image";
-import { ScrollText, ShoppingBag, Menu, X, FileCheck2, Users } from "lucide-react";
+import Link from "next/link";
+import { ScrollText, ShoppingBag, Menu, X, FileCheck2, Users, ReceiptText } from "lucide-react";
 
 export default function Navbar() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -49,6 +50,10 @@ export default function Navbar() {
 
           {/* Desktop Nav Links */}
           <nav className="hidden xl:flex items-center gap-5">
+            <Link href="/payments" className="flex items-center gap-2 text-sm font-medium text-[#fae19c] transition-colors hover:text-[#d4af37]">
+              <ReceiptText aria-hidden="true" className="h-4 w-4 text-[#d4af37]" />
+              <span>Payments</span>
+            </Link>
             <button
               onClick={() => scrollToSection("conference-team")}
               className="text-sm font-medium text-[#f6eedb]/85 hover:text-[#d4af37] transition-colors flex items-center gap-2"
@@ -128,6 +133,10 @@ export default function Navbar() {
       {/* Mobile Drawer */}
       {mobileMenuOpen && (
         <div id="mobile-navigation" className="xl:hidden bg-[#1f060f] border-b border-[#d4af37]/30 px-4 pt-3 pb-6 space-y-3 shadow-2xl">
+          <Link href="/payments" onClick={() => setMobileMenuOpen(false)} className="flex w-full items-center gap-2.5 rounded-md border border-[#d4af37]/30 px-3 py-2.5 text-left text-sm text-[#fae19c] hover:bg-[#3a0610]">
+            <ReceiptText aria-hidden="true" className="h-4 w-4 text-[#d4af37]" />
+            <span>Payment details & receipt</span>
+          </Link>
           <button
             onClick={() => scrollToSection("conference-team")}
             className="w-full text-left py-2.5 px-3 rounded-md text-[#f6eedb] hover:bg-[#3a0610] flex items-center gap-2.5 text-sm"

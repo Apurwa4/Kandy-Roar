@@ -11,6 +11,7 @@ import RecapVideos from "@/components/RecapVideos";
 import PageAtmosphere from "@/components/PageAtmosphere";
 import SectionDivider from "@/components/SectionDivider";
 import ConferenceTeam from "@/components/ConferenceTeam";
+import PaymentNotice from "@/components/PaymentNotice";
 
 export default function Home() {
   const handleScrollToRegister = () => {
@@ -41,6 +42,8 @@ export default function Home() {
           onRegisterClick={handleScrollToRegister}
         />
 
+        <SectionDivider />
+        <PaymentNotice />
         <SectionDivider />
         <CommunityPhoto kind="group" />
         <SectionDivider />
