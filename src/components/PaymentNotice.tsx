@@ -12,7 +12,7 @@ export default function PaymentNotice() {
             <h2 id="payment-notice-heading" className="font-heading text-2xl font-bold text-[#fae19c] sm:text-3xl">Your next step: delegate payment</h2>
             <p className="max-w-2xl text-base leading-relaxed text-[#f6eedb]/80">
               First installment: <strong className="text-[#fae19c]">LKR {PAYMENT.firstInstallment.toLocaleString("en-US")}</strong>.
-              {" "}The full delegate fee is estimated at LKR 5,000–7,000, pending venue confirmation.
+              {" "}The entity is covering a portion of your delegate fee, so your contribution is estimated at LKR 5,000–7,000, pending venue confirmation.
               View the bank details and refund policy, then submit your receipt.
             </p>
             <p className="text-base font-semibold leading-relaxed text-[#fae19c]">

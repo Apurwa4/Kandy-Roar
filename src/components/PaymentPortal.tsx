@@ -87,9 +87,9 @@ export default function PaymentPortal() {
 
       <div className="mb-8 grid gap-4 sm:grid-cols-2">
         <div className="rounded-2xl border border-[#d4af37]/30 bg-[#23040a] p-6">
-          <p className="text-sm font-semibold uppercase tracking-widest text-[#d4af37]">Estimated full delegate fee</p>
+          <p className="text-sm font-semibold uppercase tracking-widest text-[#d4af37]">Estimated delegate contribution</p>
           <p className="mt-3 font-heading text-3xl font-bold text-[#fae19c]">LKR 5,000–7,000</p>
-          <p className="mt-3 text-base leading-relaxed text-[#f6eedb]/75">The venue is still being confirmed. The final fee and remaining balance will be announced once the venue is confirmed.</p>
+          <p className="mt-3 text-base leading-relaxed text-[#f6eedb]/75">The entity is covering a portion of your delegate fee, so your contribution is estimated at LKR 5,000–7,000. The final amount and remaining balance will be announced once the venue is confirmed.</p>
         </div>
         <div className="hero-registration-panel rounded-2xl p-6">
           <p className="text-sm font-semibold uppercase tracking-widest text-[#d4af37]">First installment</p>
@@ -97,7 +97,7 @@ export default function PaymentPortal() {
           <p className="mt-4 rounded-xl border border-[#d4af37]/40 bg-[#110609]/40 p-3 text-base font-semibold leading-relaxed text-[#fae19c]">
             Payment deadline: <time dateTime={PAYMENT.firstInstallmentDeadline}>{PAYMENT.firstInstallmentDeadlineLabel}</time>.
           </p>
-          <p className="mt-3 text-base leading-relaxed text-[#f6eedb]/75">This installment counts toward your full delegate fee. Submit the receipt below after making the transfer.</p>
+          <p className="mt-3 text-base leading-relaxed text-[#f6eedb]/75">This installment counts toward your portion of the delegate fee. Submit the receipt below after making the transfer.</p>
         </div>
       </div>
 
@@ -206,7 +206,7 @@ export default function PaymentPortal() {
                   </div>
                   <label className="flex cursor-pointer items-start gap-3 rounded-xl border border-[#c9b382] bg-white p-4 text-sm leading-relaxed">
                     <input name="policyAccepted" type="checkbox" value="true" required className="mt-1 h-5 w-5 shrink-0 accent-[#750f24]" />
-                    <span>I have read the <a href={PAYMENT.policyUrl} target="_blank" rel="noopener noreferrer" className="font-semibold text-[#750f24] underline underline-offset-4">Entity Refund Policy 26.27</a> and understand that the final delegate fee is pending venue confirmation.</span>
+                    <span>I have read the <a href={PAYMENT.policyUrl} target="_blank" rel="noopener noreferrer" className="font-semibold text-[#750f24] underline underline-offset-4">Entity Refund Policy 26.27</a> and understand that my final contribution to the delegate fee is pending venue confirmation.</span>
                   </label>
                   <div hidden aria-hidden="true"><label>Website<input name="website" tabIndex={-1} autoComplete="off" /></label></div>
                 </fieldset>
