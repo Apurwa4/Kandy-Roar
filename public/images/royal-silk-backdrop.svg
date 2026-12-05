@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" fill="none">
+  <defs>
+    <linearGradient id="burgundy" x1="90" y1="70" x2="1480" y2="1000" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3c0c1d"/><stop offset=".25" stop-color="#240912"/><stop offset=".55" stop-color="#1b070e"/><stop offset=".8" stop-color="#3c0c1e"/><stop offset="1" stop-color="#260812"/>
+    </linearGradient>
+    <linearGradient id="leftFold" x1="-60" y1="0" x2="510" y2="1000" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#18060d"/><stop offset=".21" stop-color="#75253d" stop-opacity=".45"/><stop offset=".32" stop-color="#a24b5a" stop-opacity=".32"/><stop offset=".39" stop-color="#4b1429" stop-opacity=".6"/><stop offset=".56" stop-color="#10050a" stop-opacity=".7"/><stop offset=".76" stop-color="#652036" stop-opacity=".3"/><stop offset="1" stop-color="#30101c" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="rightFold" x1="1140" y1="50" x2="1600" y2="830" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#b65869" stop-opacity="0"/><stop offset=".24" stop-color="#7b2b43" stop-opacity=".2"/><stop offset=".38" stop-color="#ad5466" stop-opacity=".29"/><stop offset=".44" stop-color="#4b152a" stop-opacity=".55"/><stop offset=".58" stop-color="#14050d" stop-opacity=".8"/><stop offset=".77" stop-color="#8b354d" stop-opacity=".4"/><stop offset="1" stop-color="#2e0b1b" stop-opacity=".3"/>
+    </linearGradient>
+    <linearGradient id="lowerFold" x1="110" y1="1000" x2="1460" y2="750" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#46152a" stop-opacity=".2"/><stop offset=".35" stop-color="#8f3c52" stop-opacity=".28"/><stop offset=".44" stop-color="#4a172a" stop-opacity=".2"/><stop offset=".65" stop-color="#13070d" stop-opacity=".5"/><stop offset="1" stop-color="#461526" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="silkLight" cx="0" cy="0" r="1" gradientTransform="translate(1260 220) rotate(115) scale(780 650)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8f3b50" stop-opacity=".16"/><stop offset="1" stop-color="#8f3b50" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="quietCenter" cx="0" cy="0" r="1" gradientTransform="translate(740 500) rotate(90) scale(570 850)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#10060b" stop-opacity=".27"/><stop offset="1" stop-color="#10060b" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="weave" width="5" height="5" patternUnits="userSpaceOnUse">
+      <path d="M0 .5H5M.5 0V5" stroke="#edc5b2" stroke-opacity=".023" stroke-width=".5"/>
+      <path d="M0 3H5M3 0V5" stroke="#080308" stroke-opacity=".12" stroke-width=".5"/>
+    </pattern>
+  </defs>
+  <path d="M0 0H1600V1000H0Z" fill="url(#burgundy)"/>
+  <!-- Broad, gently curving highlights suggest woven silk, not rigid panels. -->
+  <path d="M-150-80H300C112 175 125 375 310 573 434 706 391 891 596 1080H-150Z" fill="url(#leftFold)"/>
+  <path d="M-70-80H113C27 164 60 360 176 564 244 685 239 875 370 1080H-70Z" fill="url(#leftFold)" opacity=".52"/>
+  <path d="M1185-80H1740V1080H1104C1357 847 1174 649 1334 424 1448 263 1326 70 1185-80Z" fill="url(#rightFold)"/>
+  <path d="M1434-80H1740V1080H1420C1576 858 1454 661 1539 433 1591 293 1538 74 1434-80Z" fill="url(#rightFold)" opacity=".67"/>
+  <path d="M-100 867C244 1064 488 788 798 864 1164 955 1298 734 1700 859V1080H-100Z" fill="url(#lowerFold)"/>
+  <path d="M0 0H1600V1000H0Z" fill="url(#silkLight)"/>
+  <path d="M0 0H1600V1000H0Z" fill="url(#quietCenter)"/>
+  <path d="M0 0H1600V1000H0Z" fill="url(#weave)"/>
+</svg>
