@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" fill="none">
+  <defs>
+    <radialGradient id="hallLight" cx="0" cy="0" r="1" gradientTransform="translate(1120 390) rotate(90) scale(650 800)" gradientUnits="userSpaceOnUse"><stop stop-color="#672235" stop-opacity=".42"/><stop offset=".65" stop-color="#3c1020" stop-opacity=".2"/><stop offset="1" stop-color="#110609" stop-opacity="0"/></radialGradient>
+    <linearGradient id="pillar" x1="0" y1="0" x2="88" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#30151b"/><stop offset=".3" stop-color="#60402d"/><stop offset=".5" stop-color="#85623b"/><stop offset=".7" stop-color="#4c2b26"/><stop offset="1" stop-color="#221016"/></linearGradient>
+    <linearGradient id="gold" x1="800" y1="125" x2="800" y2="850" gradientUnits="userSpaceOnUse"><stop stop-color="#c8a563" stop-opacity=".4"/><stop offset=".5" stop-color="#9b7545" stop-opacity=".24"/><stop offset="1" stop-color="#d2ad65" stop-opacity=".08"/></linearGradient>
+    <linearGradient id="floor" x1="800" y1="750" x2="800" y2="1000" gradientUnits="userSpaceOnUse"><stop stop-color="#49202a" stop-opacity="0"/><stop offset=".45" stop-color="#49202a" stop-opacity=".32"/><stop offset="1" stop-color="#110609" stop-opacity=".6"/></linearGradient>
+    <linearGradient id="edgeShade" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#110609" stop-opacity=".3"/><stop offset=".2" stop-color="#110609" stop-opacity="0"/><stop offset=".8" stop-color="#110609" stop-opacity="0"/><stop offset="1" stop-color="#110609" stop-opacity=".3"/></linearGradient>
+    <pattern id="lattice" width="48" height="64" patternUnits="userSpaceOnUse"><path d="m24 3 21 29-21 29L3 32 24 3Z" stroke="#c7a35e" stroke-opacity=".08"/><path d="m24 20 9 12-9 12-9-12 9-12Z" stroke="#c7a35e" stroke-opacity=".06"/><circle cx="24" cy="32" r="2" fill="#c7a35e" fill-opacity=".13"/></pattern>
+    <g id="column">
+      <path d="M12 214H76L67 268H21L12 214Z" fill="url(#pillar)"/>
+      <path d="M21 268H67V802H21V268Z" fill="url(#pillar)"/>
+      <path d="M21 802H67L80 858H8L21 802Z" fill="url(#pillar)"/>
+      <path d="M5 193H83V214H5V193ZM0 174H88V193H0V174ZM8 858H80V877H8V858ZM0 877H88V895H0V877Z" fill="#785331" fill-opacity=".55"/>
+      <g stroke="#b8904e" stroke-opacity=".25"><path d="M12 203H76M8 184H80M16 868H72M7 886H81M24 279H64M24 785H64"/><path d="M31 291V772M44 291V772M57 291V772" stroke-opacity=".14"/><path d="m25 236 19 17 19-17M25 244l19 17 19-17"/></g>
+    </g>
+    <g id="lotus" stroke="#bc9856" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0 24C-14 8-13-10 0-26 13-10 14 8 0 24Z"/><path d="M0 24C-23 17-34 1-28-18-9-12 0 4 0 24ZM0 24C23 17 34 1 28-18 9-12 0 4 0 24Z"/><path d="M-6 25C-27 29-43 18-43 4-25 1-10 10-6 25ZM6 25C27 29 43 18 43 4 25 1 10 10 6 25Z"/><path d="M-28 32H28M-18 37H18"/>
+    </g>
+  </defs>
+
+  <path d="M0 0H1600V1000H0Z" fill="url(#hallLight)"/>
+
+  <!-- A carved timber roof cornice and a quiet, symmetrical colonnade. -->
+  <path d="M0 110H1600V146H0V110Z" fill="#3f1d23" fill-opacity=".36"/>
+  <path d="M0 113H1600M0 123H1600M0 143H1600" stroke="#b18b4e" stroke-opacity=".19"/>
+  <path d="m0 137 24-12 24 12 24-12 24 12 24-12 24 12 24-12 24 12 24-12 24 12 24-12 24 12 24-12 24 12 24-12 24 12 24-12 24 12 24-12 24 12 24-12 24 12 24-12 24 12 24-12 24 12 24-12 24 12 24-12 24 12 24-12 24 12 24-12 24 12 24-12 24 12 24-12 24 12 24-12 24 12 24-12 24 12 24-12 24 12 24-12 24 12 24-12 24 12 24-12 24 12 24-12 24 12 24-12 24 12 24-12 24 12 24-12 24 12 24-12 24 12 24-12 24 12 24-12 24 12 24-12 24 12" stroke="#b18b4e" stroke-opacity=".12"/>
+
+  <!-- The tall ceremonial arch sits behind the Kandyan figures. -->
+  <path d="M855 856V393C855 302 914 255 1006 216 1051 197 1086 170 1110 144 1134 170 1169 197 1214 216 1306 255 1365 302 1365 393V856Z" fill="#5c2731" fill-opacity=".13" stroke="url(#gold)" stroke-width="2"/>
+  <path d="M879 850V397C879 318 934 276 1018 240 1058 222 1087 200 1110 176 1133 200 1162 222 1202 240 1286 276 1341 318 1341 397V850" stroke="url(#gold)"/>
+  <path d="M902 846V409C902 339 954 299 1031 266 1064 251 1089 233 1110 211 1131 233 1156 251 1189 266 1266 299 1318 339 1318 409V846Z" fill="url(#lattice)"/>
+  <path d="M869 449H1351M869 459H1351" stroke="#b18b4e" stroke-opacity=".12"/>
+  <use href="#lotus" transform="translate(1110 326) scale(1.45)" opacity=".26"/>
+  <circle cx="1110" cy="326" r="82" stroke="#b18b4e" stroke-opacity=".13"/>
+  <circle cx="1110" cy="326" r="91" stroke="#b18b4e" stroke-opacity=".08" stroke-dasharray="2 9"/>
+
+  <!-- Recessed arches on the far walls create depth without competing with copy. -->
+  <path d="M165 850V419C165 329 231 271 309 245 351 231 381 207 401 185 421 207 451 231 493 245 571 271 637 329 637 419V850" stroke="#a17a47" stroke-opacity=".1" stroke-width="2"/>
+  <path d="M190 847V424C190 345 250 294 320 270 355 258 381 240 401 219 421 240 447 258 482 270 552 294 612 345 612 424V847" stroke="#a17a47" stroke-opacity=".065"/>
+
+  <g opacity=".66"><use href="#column" transform="translate(30 0)"/><use href="#column" transform="translate(1482 0)"/></g>
+  <g opacity=".28"><use href="#column" transform="translate(716 65) scale(.86 .91)"/></g>
+
+  <!-- Burgundy royal pennants, with small gold lotus medallions. -->
+  <g opacity=".42"><path d="M130 145H191V346L160.5 321 130 346V145Z" fill="#5d1527"/><path d="M135 145V335L160.5 314 186 335V145" stroke="#aa8044" stroke-opacity=".5"/><use href="#lotus" transform="translate(160.5 246) scale(.43)" opacity=".65"/><path d="M1409 145H1470V346L1439.5 321 1409 346V145Z" fill="#5d1527"/><path d="M1414 145V335L1439.5 314 1465 335V145" stroke="#aa8044" stroke-opacity=".5"/><use href="#lotus" transform="translate(1439.5 246) scale(.43)" opacity=".65"/></g>
+
+  <!-- A low, softly reflected palace floor grounds the architecture. -->
+  <path d="M0 794H1600V1000H0Z" fill="url(#floor)"/>
+  <g stroke="#b18b4e" stroke-opacity=".075"><path d="M0 876H1600M0 925H1600M0 988H1600M800 807 125 1000M800 807 452 1000M800 807V1000M800 807 1148 1000M800 807 1475 1000"/></g>
+  <path d="M0 0H1600V1000H0Z" fill="url(#edgeShade)"/>
+</svg>

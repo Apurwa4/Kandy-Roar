@@ -508,6 +508,18 @@ body {
 .theme-switch-compact { padding: 0.625rem 0.875rem; min-height: 2.75rem; }
 .christmas-greeting { display: none; }
 
+.site-surface { background-color: transparent; }
+
+.royal-palace {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background: url("/images/royal-palace-backdrop.svg") center bottom / cover no-repeat;
+}
+
+[data-theme="christmas"] .royal-palace { display: none; }
+
 .winter-scene {
   position: fixed;
   inset: 0;
@@ -548,7 +560,6 @@ body {
 
 .winter-paused .winter-snowflake { animation-play-state: paused; }
 
-[data-theme="christmas"] .site-surface { background-color: transparent; }
 [data-theme="christmas"] .page-atmosphere,
 [data-theme="christmas"] .royal-watermark { display: none; }
 
@@ -652,6 +663,7 @@ body {
 }
 
 @media (max-width: 639px) {
+  .royal-palace { background-position: 68% bottom; }
   .winter-snowflake-extra { display: none; }
   .winter-landscape { background-size: auto 80%; }
 }

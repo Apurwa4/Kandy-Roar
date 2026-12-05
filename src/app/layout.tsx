@@ -50,6 +50,7 @@ export default function RootLayout({
       className={`${cinzel.variable} ${jakarta.variable} scroll-smooth`}
     >
       <body className="min-h-screen bg-[var(--ui-canvas)] text-[var(--ui-text)] font-sans antialiased selection:bg-[var(--ui-accent)] selection:text-[var(--ui-canvas)]">
+        <div aria-hidden="true" className="royal-palace" />
         <WinterAtmosphere />
         {children}
       </body>
