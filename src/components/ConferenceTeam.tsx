@@ -41,10 +41,10 @@ const oc: Group[] = [
 
 function MemberCard({ member }: { member: Member }) {
   return (
-    <article className="team-card group flex h-full w-full max-w-[220px] flex-col overflow-hidden rounded-t-[5.5rem] rounded-b-xl border border-[#d4af37]/30 text-center">
+    <article className="team-card group flex h-full w-full max-w-[220px] flex-col overflow-hidden rounded-t-[5.5rem] rounded-b-xl border border-[var(--ui-accent)]/30 text-center">
       <div className="team-portrait relative mx-3 mt-3 aspect-[4/5] overflow-hidden rounded-t-[5.5rem]">
         {!member.image ? (
-          <div className="absolute inset-0 flex flex-col items-center justify-center gap-3 text-[#d4af37]/50" aria-label={`Portrait of ${member.name} coming soon`}>
+          <div className="absolute inset-0 flex flex-col items-center justify-center gap-3 text-[var(--ui-accent)]/50" aria-label={`Portrait of ${member.name} coming soon`}>
             <Users className="h-16 w-16" strokeWidth={1} aria-hidden="true" />
             <span className="text-[10px] uppercase tracking-widest">Portrait coming soon</span>
           </div>
@@ -52,9 +52,9 @@ function MemberCard({ member }: { member: Member }) {
           <Image src={member.image} alt={member.name} fill sizes="(max-width: 480px) 44vw, 220px" className="object-contain object-bottom transition-transform duration-500 motion-safe:group-hover:scale-[1.035]" />
         )}
       </div>
-      <div className="relative min-h-24 flex-1 border-t border-[#d4af37]/25 bg-[#1c060d]/90 px-3 py-4">
-        <h5 className="font-heading text-base font-bold text-[#f6eedb]">{member.name}</h5>
-        <p className="mt-1.5 text-[10px] font-medium leading-relaxed tracking-wider text-[#f1cf6b] sm:text-[11px]">{member.role}</p>
+      <div className="relative min-h-24 flex-1 border-t border-[var(--ui-accent)]/25 bg-[var(--ui-card-base)]/90 px-3 py-4">
+        <h5 className="font-heading text-base font-bold text-[var(--ui-text)]">{member.name}</h5>
+        <p className="mt-1.5 text-[10px] font-medium leading-relaxed tracking-wider text-[var(--ui-detail)] sm:text-[11px]">{member.role}</p>
       </div>
     </article>
   );
@@ -66,11 +66,11 @@ export default function ConferenceTeam() {
   return (
     <section id="conference-team" aria-labelledby="team-heading" className="section-shell relative">
       <div className="mx-auto mb-10 max-w-2xl text-center">
-        <span className="inline-flex items-center gap-2 rounded-full border border-[#d4af37]/40 bg-[#3a0610] px-4 py-1.5 text-xs font-bold uppercase tracking-widest text-[#fae19c]"><Crown size={15} /> The Royal Council</span>
+        <span className="inline-flex items-center gap-2 rounded-full border border-[var(--ui-accent)]/40 bg-[var(--ui-panel-raised)] px-4 py-1.5 text-xs font-bold uppercase tracking-widest text-[var(--ui-heading)]"><Crown size={15} /> The Royal Council</span>
         <h2 id="team-heading" className="section-title mt-5">Conference <span className="gold-text">Team</span></h2>
-        <p className="section-description mt-4 text-[#f6eedb]/75">The people bringing the kingdom to life. Meet the leaders and organizers behind Kandy Roar 7.0.</p>
+        <p className="section-description mt-4 text-[var(--ui-text)]/75">The people bringing the kingdom to life. Meet the leaders and organizers behind Kandy Roar 7.0.</p>
       </div>
-      <div role="tablist" aria-label="Conference committees" className="mx-auto mb-5 flex max-w-sm rounded-full border border-[#d4af37]/35 bg-[#23040a] p-1.5">
+      <div role="tablist" aria-label="Conference committees" className="mx-auto mb-5 flex max-w-sm rounded-full border border-[var(--ui-accent)]/35 bg-[var(--ui-panel)] p-1.5">
         {(["EB", "OC"] as const).map((tab, index) => (
           <button key={tab} ref={el => { tabs.current[index] = el; }} id={`team-tab-${tab}`} role="tab" aria-selected={committee === tab} aria-controls={`team-panel-${tab}`} tabIndex={committee === tab ? 0 : -1}
             onClick={() => setCommittee(tab)} onKeyDown={event => {
@@ -79,20 +79,20 @@ export default function ConferenceTeam() {
                 const next = event.key === "Home" ? 0 : event.key === "End" ? 1 : 1 - index;
                 setCommittee(next === 0 ? "EB" : "OC"); tabs.current[next]?.focus();
               }
-            }} className={`flex flex-1 items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-bold tracking-widest transition-colors focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#fae19c] ${committee === tab ? "gold-btn" : "text-[#fae19c]/70 hover:text-[#fae19c]"}`}>
+            }} className={`flex flex-1 items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-bold tracking-widest transition-colors focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--ui-heading)] ${committee === tab ? "gold-btn" : "text-[var(--ui-heading)]/70 hover:text-[var(--ui-heading)]"}`}>
             {tab === "EB" ? <Crown size={16} /> : <Users size={16} />}{tab === "EB" ? "FACI's" : tab}
           </button>
         ))}
       </div>
       {(["EB", "OC"] as const).map(panel => (
-      <div key={panel} id={`team-panel-${panel}`} role="tabpanel" aria-labelledby={`team-tab-${panel}`} hidden={committee !== panel} tabIndex={0} className="focus-visible:outline-[#d4af37]">
-        <h3 className="text-center font-heading text-xl text-[#fae19c]">{panel === "EB" ? "FACI's" : "Organizing Committee"}</h3>
+      <div key={panel} id={`team-panel-${panel}`} role="tabpanel" aria-labelledby={`team-tab-${panel}`} hidden={committee !== panel} tabIndex={0} className="focus-visible:outline-[var(--ui-accent)]">
+        <h3 className="text-center font-heading text-xl text-[var(--ui-heading)]">{panel === "EB" ? "FACI's" : "Organizing Committee"}</h3>
         {(panel === "EB" ? eb : oc).map(group => (
           <div key={group.title} className="mt-12 sm:mt-16">
             <div className="mb-7 flex items-center justify-center gap-4 text-center">
-              <span aria-hidden="true" className="h-px w-8 bg-[#d4af37]/40 sm:w-16" />
-              <h4 className="text-xs font-semibold uppercase tracking-[0.18em] text-[#f1cf6b] sm:text-sm">{group.title}</h4>
-              <span aria-hidden="true" className="h-px w-8 bg-[#d4af37]/40 sm:w-16" />
+              <span aria-hidden="true" className="h-px w-8 bg-[var(--ui-accent)]/40 sm:w-16" />
+              <h4 className="text-xs font-semibold uppercase tracking-[0.18em] text-[var(--ui-detail)] sm:text-sm">{group.title}</h4>
+              <span aria-hidden="true" className="h-px w-8 bg-[var(--ui-accent)]/40 sm:w-16" />
             </div>
             <div className={`flex flex-wrap justify-center gap-x-4 gap-y-6 sm:gap-x-6 ${group.members.length === 5 ? "lg:mx-auto lg:max-w-[708px]" : ""}`}>
               {group.members.map(member => (

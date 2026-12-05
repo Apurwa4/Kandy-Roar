@@ -50,6 +50,30 @@
 }
 
 :root {
+  --ui-canvas: #110609;
+  --ui-text: #f6eedb;
+  --ui-accent: #d4af37;
+  --ui-heading: #fae19c;
+  --ui-detail: #f1cf6b;
+  --ui-panel: #23040a;
+  --ui-panel-raised: #3a0610;
+  --ui-panel-hover: #580b1a;
+  --ui-strong: #750f24;
+  --ui-header: #16060c;
+  --ui-drawer: #1f060f;
+  --ui-card-base: #1c060d;
+  --ui-recap: #1c050b;
+  --ui-footer: #080808;
+  --ui-white-heading: #ffffff;
+  --ui-form: #fbf7ee;
+  --ui-form-border: #c9b382;
+  --ui-form-text: #2b1810;
+  --ui-ink: #210408;
+  --ui-muted: #6b4e45;
+  --ui-note: #f4e8ce;
+  --ui-form-body: #4a2e2b;
+  --ui-placeholder: #5a403a;
+  --ui-ink-accent: #8a650c;
   --background: #110609;
   --foreground: #f6eedb;
   --crimson-900: #23040a;
@@ -66,8 +90,8 @@
 }
 
 body {
-  background-color: #110609;
-  color: #f6eedb;
+  background-color: var(--ui-canvas);
+  color: var(--ui-text);
   font-family: var(--font-body), sans-serif;
   overflow-x: hidden;
   selection-background-color: #d4af37;
@@ -425,4 +449,214 @@ body {
 }
 ::-webkit-scrollbar-thumb:hover {
   background: #d4af37;
+}
+
+/* The Royal palette above stays the default. Only an explicit visitor choice
+   enables the snowy palette; every content/form component uses the same tokens. */
+:root[data-theme="christmas"] {
+  color-scheme: light;
+  --ui-canvas: #edf7fc;
+  --ui-text: #203f53;
+  --ui-accent: #28627c;
+  --ui-heading: #173e57;
+  --ui-detail: #245973;
+  --ui-panel: #ffffff;
+  --ui-panel-raised: #e3f0f8;
+  --ui-panel-hover: #d6e9f4;
+  --ui-strong: #215776;
+  --ui-header: #f4fbff;
+  --ui-drawer: #f0f9fd;
+  --ui-card-base: #eaf5fb;
+  --ui-recap: #f9fdff;
+  --ui-footer: #153c54;
+  --ui-white-heading: #173e57;
+  --ui-form: #ffffff;
+  --ui-form-border: #a2c1d2;
+  --ui-form-text: #203f53;
+  --ui-ink: #17394d;
+  --ui-muted: #486678;
+  --ui-note: #e7f3fa;
+  --ui-form-body: #34586e;
+  --ui-placeholder: #527185;
+  --ui-ink-accent: #28627c;
+  --background: #edf7fc;
+  --foreground: #203f53;
+}
+
+.theme-switch {
+  display: inline-flex;
+  min-height: 3rem;
+  align-items: center;
+  justify-content: center;
+  gap: 0.625rem;
+  border: 1px solid #d4af3766;
+  border-radius: 999px;
+  padding: 0.75rem 1.125rem;
+  background: linear-gradient(120deg, #380b18, #19080f);
+  color: #fae19c;
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.3;
+  box-shadow: 0 4px 22px #d4af3714;
+  cursor: pointer;
+  transition: border-color 180ms ease, box-shadow 180ms ease;
+}
+
+.theme-switch:hover { border-color: #fae19c; box-shadow: 0 4px 24px #d4af3726; }
+.theme-switch:focus-visible { outline: 3px solid var(--ui-accent); outline-offset: 4px; }
+.theme-switch-sparkle { margin-left: 0.375rem; font-size: 1.5rem; line-height: 0.75; }
+.theme-switch-compact { padding: 0.625rem 0.875rem; min-height: 2.75rem; }
+.christmas-greeting { display: none; }
+
+.winter-scene {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+  background: radial-gradient(ellipse at 50% -20%, #9dc8dc88, transparent 65%), linear-gradient(180deg, #daeef7, #f5fbfe 80%);
+}
+
+.winter-landscape {
+  position: absolute;
+  inset: 0;
+  background: url("/images/christmas-winter-landscape.svg") center bottom / cover no-repeat;
+  opacity: 0.85;
+}
+
+.winter-glow { position: absolute; border-radius: 50%; background: #ffffff88; filter: blur(5px); }
+.winter-glow-one { top: 12%; left: 5%; width: 5rem; height: 5rem; opacity: 0.45; }
+.winter-glow-two { top: 36%; right: 3%; width: 8rem; height: 8rem; opacity: 0.3; }
+
+.winter-snowflake {
+  position: absolute;
+  top: -12px;
+  width: var(--snow-size);
+  height: var(--snow-size);
+  border-radius: 50%;
+  background: white;
+  box-shadow: 0 0 6px #ffffffbb, 0 1px 3px #32759726;
+  animation: winterSnowfall var(--snow-duration) linear var(--snow-delay) infinite;
+}
+
+@keyframes winterSnowfall {
+  0% { opacity: 0; transform: translate3d(0, -12px, 0); }
+  8% { opacity: 0.85; }
+  90% { opacity: 0.65; }
+  100% { opacity: 0; transform: translate3d(var(--snow-drift), calc(100vh + 24px), 0); }
+}
+
+.winter-paused .winter-snowflake { animation-play-state: paused; }
+
+[data-theme="christmas"] .site-surface { background-color: transparent; }
+[data-theme="christmas"] .page-atmosphere,
+[data-theme="christmas"] .royal-watermark { display: none; }
+
+[data-theme="christmas"] .christmas-greeting {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  color: #34728c;
+  font-family: var(--font-heading), Georgia, serif;
+  font-size: clamp(1.125rem, 2.5vw, 1.5rem);
+  font-weight: 600;
+  letter-spacing: 0.015em;
+}
+
+[data-theme="christmas"] .theme-switch {
+  border-color: #a2c7db;
+  background: linear-gradient(130deg, #ffffffef, #e5f3fcef);
+  color: #204d67;
+  box-shadow: 0 5px 20px #366c8b14, inset 0 1px 0 white;
+}
+
+[data-theme="christmas"] .theme-switch:hover { border-color: #397794; box-shadow: 0 5px 22px #366c8b26; }
+
+[data-theme="christmas"] .gold-text,
+[data-theme="christmas"] .gold-text-bright {
+  background-image: linear-gradient(130deg, #12334b, #386e89 55%, #1c4b67);
+}
+
+[data-theme="christmas"] .hero-registration-panel,
+[data-theme="christmas"] .crimson-card {
+  border-color: #9abfd2a6;
+  background: linear-gradient(140deg, #ffffffed, #edf7fbe8);
+  box-shadow: 0 15px 45px -25px #2f668f4d, inset 0 1px 0 white;
+}
+
+[data-theme="christmas"] .crimson-card-hover:hover { border-color: #639ab5; box-shadow: 0 12px 32px -15px #245f8340; }
+
+[data-theme="christmas"] .gold-btn {
+  color: #ffffff;
+  background: linear-gradient(125deg, #316d8a, #174b6a);
+  box-shadow: 0 5px 20px #20557033, inset 0 1px 0 #ffffff40;
+}
+
+[data-theme="christmas"] .gold-btn:hover { background: linear-gradient(125deg, #285f7b, #123d57); box-shadow: 0 6px 24px #2055704d; }
+
+[data-theme="christmas"] .gold-border,
+[data-theme="christmas"] .gold-border-glow { border-color: #96bdd1; box-shadow: 0 0 20px #6c9dbb26; }
+
+[data-theme="christmas"] .team-card {
+  background: linear-gradient(160deg, #ffffff, #e2f0f9 75%);
+  box-shadow: 0 12px 35px -25px #2e668b66;
+}
+
+[data-theme="christmas"] .team-portrait { background: radial-gradient(ellipse at 50% 65%, #a8cde77d, transparent 72%); }
+
+[data-theme="christmas"] .parchment-scroll,
+[data-theme="christmas"] .registration-wizard.parchment-scroll {
+  color-scheme: light;
+  color: #203f53;
+  border-color: #a2c1d2;
+  background: linear-gradient(140deg, #ffffff, #edf7fc);
+  box-shadow: 0 20px 55px #2a61851f, inset 0 1px 0 #ffffff;
+}
+
+[data-theme="christmas"] .registration-wizard::before { background: linear-gradient(130deg, #a9c9db, #e5f3fc 28%, #90b9d1 65%, #c3e0ef); }
+[data-theme="christmas"] .registration-wizard::after { border-color: #a5c7da; box-shadow: 0 0 0 1px #ffffff, inset 0 0 10px #9ec3db33; }
+
+/* Photographic overlays and the footer retain light text on dark blue surfaces. */
+[data-theme="christmas"] .theme-inverse {
+  --ui-text: #edf7ff;
+  --ui-heading: #f1faff;
+  --ui-detail: #deefff;
+  --ui-accent: #b3dcf2;
+  --ui-panel: #173d55;
+  --ui-panel-raised: #1e4c67;
+  --ui-panel-hover: #2b6483;
+  --ui-strong: #173d55;
+  --ui-ink: #15374d;
+  --ui-white-heading: #ffffff;
+}
+
+[data-theme="christmas"] .hero-artwork::before {
+  content: "";
+  position: absolute;
+  width: 94%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  border: 1px solid #ffffffdd;
+  background: radial-gradient(ellipse at 50% 25%, #ffffffcc, #e4f3fc66 65%, transparent 72%);
+  box-shadow: inset 0 0 40px #ffffff88, 0 15px 70px #7ba8bf26;
+}
+
+[data-theme="christmas"] ::selection { color: white; background: #28627c; }
+[data-theme="christmas"] ::-webkit-scrollbar-track { background: #edf7fc; }
+[data-theme="christmas"] ::-webkit-scrollbar-thumb { border-color: #edf7fc; background: #76a4bf; }
+[data-theme="christmas"] ::-webkit-scrollbar-thumb:hover { background: #39728e; }
+
+@media (min-width: 1024px) {
+  [data-theme="christmas"] .christmas-greeting { justify-content: flex-start; }
+}
+
+@media (max-width: 639px) {
+  .winter-snowflake-extra { display: none; }
+  .winter-landscape { background-size: auto 80%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .winter-snowflake { display: none; animation: none; }
+  .theme-switch { transition: none; }
 }

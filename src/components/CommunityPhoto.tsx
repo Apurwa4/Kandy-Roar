@@ -52,15 +52,15 @@ export function TogetherWeRoar() {
   return (
     <section aria-labelledby="together-we-roar" className="section-shell relative">
       <div className="mb-7 text-center">
-        <h2 id="together-we-roar" className="section-title text-[#fae19c]">Together we Roar</h2>
-        <p className="section-description mx-auto mt-3 max-w-2xl text-[#f6eedb]/70">
+        <h2 id="together-we-roar" className="section-title text-[var(--ui-heading)]">Together we Roar</h2>
+        <p className="section-description mx-auto mt-3 max-w-2xl text-[var(--ui-text)]/70">
           United by purpose. Connected by the people who make every roar possible.
         </p>
       </div>
       <div className="mx-auto grid max-w-5xl items-start gap-6 md:grid-cols-2">
         {(["eb", "members"] as const).map(kind => (
           <div key={kind} data-reveal onPointerMove={followCursor} onPointerLeave={resetPhoto} onPointerCancel={resetPhoto} className="together-photo page-reveal mx-auto w-full max-w-lg">
-          <figure className="together-photo-frame relative rounded-2xl border border-[#d4af37]/40 bg-[#23040a] p-2 shadow-[0_16px_60px_-20px_rgba(212,175,55,0.25)] sm:p-3">
+          <figure className="together-photo-frame relative rounded-2xl border border-[var(--ui-accent)]/40 bg-[var(--ui-panel)] p-2 shadow-[0_16px_60px_-20px_rgba(212,175,55,0.25)] sm:p-3">
             <Image
               src={stories[kind].image}
               alt={stories[kind].alt}
@@ -141,20 +141,20 @@ export default function CommunityPhoto({ kind }: { kind: keyof typeof stories })
     <section ref={sectionRef} aria-labelledby={`community-${kind}`} className="community-photo section-shell relative">
       <div className="mb-6 flex items-end justify-between gap-6">
         <div className="max-w-2xl">
-          {kind === "group" && <p className="mb-3 flex items-center gap-3 text-[10px] font-semibold uppercase tracking-[0.25em] text-[#d4af37] sm:text-xs">
-            <span aria-hidden="true" className="h-px w-8 bg-[#d4af37]/60" />
+          {kind === "group" && <p className="mb-3 flex items-center gap-3 text-[10px] font-semibold uppercase tracking-[0.25em] text-[var(--ui-accent)] sm:text-xs">
+            <span aria-hidden="true" className="h-px w-8 bg-[var(--ui-accent)]/60" />
             {story.label}
           </p>}
-          <h2 id={`community-${kind}`} className="section-title text-[#fae19c]">{story.title}</h2>
-          <p className="section-description mt-3 text-[#f6eedb]/70">{story.description}</p>
+          <h2 id={`community-${kind}`} className="section-title text-[var(--ui-heading)]">{story.title}</h2>
+          <p className="section-description mt-3 text-[var(--ui-text)]/70">{story.description}</p>
         </div>
       </div>
 
-      <figure ref={frameRef} className="community-photo-frame relative rounded-2xl border border-[#d4af37]/40 bg-[#23040a] p-2 shadow-[0_16px_60px_-20px_rgba(212,175,55,0.25)] sm:rounded-3xl sm:p-3">
-        <span aria-hidden="true" className="pointer-events-none absolute -left-px -top-px z-10 h-12 w-12 rounded-tl-2xl border-l-2 border-t-2 border-[#f1cf6b] sm:rounded-tl-3xl" />
+      <figure ref={frameRef} className="community-photo-frame relative rounded-2xl border border-[var(--ui-accent)]/40 bg-[var(--ui-panel)] p-2 shadow-[0_16px_60px_-20px_rgba(212,175,55,0.25)] sm:rounded-3xl sm:p-3">
+        <span aria-hidden="true" className="pointer-events-none absolute -left-px -top-px z-10 h-12 w-12 rounded-tl-2xl border-l-2 border-t-2 border-[var(--ui-detail)] sm:rounded-tl-3xl" />
         <Image src={story.image} alt={story.alt} sizes="(min-width: 1152px) 1088px, 100vw" placeholder="blur" className="h-auto w-full rounded-xl sm:rounded-2xl" />
-        <span aria-hidden="true" className="pointer-events-none absolute -bottom-px -right-px h-12 w-12 rounded-br-2xl border-b-2 border-r-2 border-[#f1cf6b] sm:rounded-br-3xl" />
-        <figcaption className="flex items-center justify-between gap-3 px-2 pb-1 pt-4 text-[9px] uppercase tracking-[0.18em] text-[#d4af37]/80 sm:text-[10px]">
+        <span aria-hidden="true" className="pointer-events-none absolute -bottom-px -right-px h-12 w-12 rounded-br-2xl border-b-2 border-r-2 border-[var(--ui-detail)] sm:rounded-br-3xl" />
+        <figcaption className="flex items-center justify-between gap-3 px-2 pb-1 pt-4 text-[9px] uppercase tracking-[0.18em] text-[var(--ui-accent)]/80 sm:text-[10px]">
           <span>Kandy Roar · Moments that unite us</span>
           <span aria-hidden="true">✦</span>
           <span className="text-right">AIESEC in Kandy</span>

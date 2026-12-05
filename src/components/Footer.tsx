@@ -25,9 +25,9 @@ export default function Footer() {
   ];
 
   return (
-    <footer className="relative bg-[#080808] border-t border-[#d4af37]/30 pt-10 sm:pt-12 pb-5 text-[#f6eedb] overflow-hidden">
+    <footer className="theme-inverse relative bg-[var(--ui-footer)] border-t border-[var(--ui-accent)]/30 pt-10 sm:pt-12 pb-5 text-[var(--ui-text)] overflow-hidden">
       {/* Decorative top border accent */}
-      <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-[#d4af37]/20 via-[#d4af37] to-[#d4af37]/20" />
+      <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-[var(--ui-accent)]/20 via-[var(--ui-accent)] to-[var(--ui-accent)]/20" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-8 lg:gap-10 pb-8 border-b border-white/10">
@@ -44,7 +44,7 @@ export default function Footer() {
                 sizes="(min-width: 640px) 224px, 192px"
                 className="block w-48 sm:w-56 max-w-full h-auto"
               />
-              <p className="font-mono text-[10px] sm:text-[11px] uppercase tracking-[0.22em] leading-loose text-[#f6eedb]/75">
+              <p className="font-mono text-[10px] sm:text-[11px] uppercase tracking-[0.22em] leading-loose text-[var(--ui-text)]/75">
                 Leadership Development Seminar<br />
                 AIESEC in Kandy
               </p>
@@ -61,7 +61,7 @@ export default function Footer() {
               />
             </div>
 
-            <p className="flex items-center gap-2.5 font-mono text-[10px] uppercase tracking-[0.2em] text-[#f6eedb]/70">
+            <p className="flex items-center gap-2.5 font-mono text-[10px] uppercase tracking-[0.2em] text-[var(--ui-text)]/70">
               <span aria-hidden="true" className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#bd1836]" />
               {isLive ? "The Gates Are Officially Open" : "Registrations open soon"}
             </p>
@@ -69,16 +69,16 @@ export default function Footer() {
 
           {/* Col 2: Delegate contacts */}
           <div className="md:col-span-7 min-w-0 space-y-4">
-            <div className="text-sm sm:text-base font-bold uppercase tracking-widest text-[#d4af37]">
+            <div className="text-sm sm:text-base font-bold uppercase tracking-widest text-[var(--ui-accent)]">
               Meet Your Royal Messengers
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-1 gap-3">
               {delegateContacts.map((contact) => (
                 <div
                   key={contact.email}
-                  className="flex items-start gap-3 rounded-2xl border border-[#d4af37]/25 bg-[#23040a]/60 p-4"
+                  className="flex items-start gap-3 rounded-2xl border border-[var(--ui-accent)]/25 bg-[var(--ui-panel)]/60 p-4"
                 >
-                  <div className="relative h-16 w-16 shrink-0 overflow-hidden rounded-full border border-[#d4af37]/50">
+                  <div className="relative h-16 w-16 shrink-0 overflow-hidden rounded-full border border-[var(--ui-accent)]/50">
                     <Image
                       src={contact.photo}
                       alt={contact.name}
@@ -88,24 +88,24 @@ export default function Footer() {
                     />
                   </div>
                   <div className="min-w-0 space-y-1.5">
-                    <h3 className="font-heading font-bold text-lg text-[#fae19c]">
+                    <h3 className="font-heading font-bold text-lg text-[var(--ui-heading)]">
                       {contact.name}
                     </h3>
-                    <p className="text-xs font-semibold uppercase tracking-wider text-[#d4af37]">
+                    <p className="text-xs font-semibold uppercase tracking-wider text-[var(--ui-accent)]">
                       Royal Messengers
                     </p>
                     <a
                       href={`mailto:${contact.email}`}
-                      className="flex items-start gap-2 text-sm text-[#f6eedb]/80 hover:text-[#fae19c] transition-colors"
+                      className="flex items-start gap-2 text-sm text-[var(--ui-text)]/80 hover:text-[var(--ui-heading)] transition-colors"
                     >
-                      <Mail className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#d4af37]" />
+                      <Mail className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[var(--ui-accent)]" />
                       <span className="break-all">{contact.email}</span>
                     </a>
                     <a
                       href={contact.phoneHref}
-                      className="flex items-center gap-2 text-sm text-[#f6eedb]/80 hover:text-[#fae19c] transition-colors"
+                      className="flex items-center gap-2 text-sm text-[var(--ui-text)]/80 hover:text-[var(--ui-heading)] transition-colors"
                     >
-                      <Phone className="h-3.5 w-3.5 shrink-0 text-[#d4af37]" />
+                      <Phone className="h-3.5 w-3.5 shrink-0 text-[var(--ui-accent)]" />
                       <span>{contact.phone}</span>
                     </a>
                   </div>
@@ -117,8 +117,8 @@ export default function Footer() {
         </div>
 
         {/* Bottom Bar */}
-        <p className="pt-5 text-center text-xs sm:text-sm leading-relaxed text-[#f6eedb]/60">
-          Made with love <span aria-hidden="true">❤️</span> by <span className="font-semibold text-[#fae19c]">Kandy Roar OC</span>
+        <p className="pt-5 text-center text-xs sm:text-sm leading-relaxed text-[var(--ui-text)]/60">
+          Made with love <span aria-hidden="true">❤️</span> by <span className="font-semibold text-[var(--ui-heading)]">Kandy Roar OC</span>
         </p>
       </div>
     </footer>

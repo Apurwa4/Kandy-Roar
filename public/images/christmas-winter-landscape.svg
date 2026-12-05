@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="960" viewBox="0 0 1600 960" fill="none">
+  <defs>
+    <linearGradient id="mountain" x1="800" y1="260" x2="800" y2="960" gradientUnits="userSpaceOnUse"><stop stop-color="#b1d2e2" stop-opacity=".65"/><stop offset="1" stop-color="#dfedf4" stop-opacity=".15"/></linearGradient>
+    <linearGradient id="snow" x1="800" y1="760" x2="800" y2="960" gradientUnits="userSpaceOnUse"><stop stop-color="#fff"/><stop offset="1" stop-color="#eaf6fc"/></linearGradient>
+    <g id="pine"><path d="M0-150-30-95H-17L-45-52H-26L-60 0H60L26-52H45L17-95H30L0-150Z" fill="currentColor"/><path d="M-3-5H3V23H-3Z" fill="currentColor"/><path d="M0-150-17-119-3-124 7-113 19-119 0-150Z" fill="#fff" opacity=".85"/><path d="m-28-83 21 5 9-8 13 8 14-5-12-18H-17l-11 18ZM-41-29l26 4 13-9 17 9 25-4-14-23H-26l-15 23Z" fill="#f4fbff" opacity=".5"/></g>
+  </defs>
+  <path d="M0 660 205 410 307 508 485 305 684 574 846 431 1000 624 1268 270 1600 610V960H0Z" fill="url(#mountain)"/>
+  <path d="m205 410-79 97 60-25 23 21 28-28 70 33-102-98Zm280-105-82 117 74-37 28 24 40-10-60-94Zm783-35-92 122 89-42 20 24 36-16 42 30-95-118Z" fill="#fff" opacity=".65"/>
+  <path d="M0 775c220-124 366-89 538-27 223 80 348 45 572-27 180-58 340-50 490 15v224H0Z" fill="#d9eaf3" opacity=".65"/>
+  <g color="#90b8cc" opacity=".38"><use href="#pine" transform="translate(50 804) scale(1.4)"/><use href="#pine" transform="translate(135 830) scale(.9)"/><use href="#pine" transform="translate(232 785) scale(1.5)"/><use href="#pine" transform="translate(335 827) scale(.8)"/><use href="#pine" transform="translate(1280 805) scale(1.15)"/><use href="#pine" transform="translate(1403 788) scale(1.65)"/><use href="#pine" transform="translate(1515 835) scale(1.25)"/></g>
+  <path d="M0 850c198-58 310-36 528 11 204 43 410 7 583-42 192-54 322-30 489 21v120H0Z" fill="#f9fdff"/>
+  <g color="#5b8ea8" opacity=".52"><use href="#pine" transform="translate(18 901) scale(1.6)"/><use href="#pine" transform="translate(100 920) scale(.75)"/><use href="#pine" transform="translate(1495 922) scale(1.1)"/><use href="#pine" transform="translate(1595 889) scale(1.8)"/></g>
+  <path d="M0 924c260-68 491 35 738 7 243-28 485-45 862-7v36H0Z" fill="url(#snow)"/>
+  <g fill="#fff" opacity=".8"><circle cx="89" cy="510" r="3"/><circle cx="322" cy="613" r="4"/><circle cx="1440" cy="453" r="4"/><circle cx="1175" cy="579" r="3"/><circle cx="1310" cy="680" r="2"/><circle cx="550" cy="710" r="3"/></g>
+</svg>

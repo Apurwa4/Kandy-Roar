@@ -22,11 +22,11 @@ export default function Home() {
   };
 
   return (
-    <div className="relative min-h-screen bg-[#110609] text-[#f6eedb] selection:bg-[#d4af37] selection:text-[#110609] overflow-x-hidden">
+    <div className="site-surface relative min-h-screen bg-[var(--ui-canvas)] text-[var(--ui-text)] selection:bg-[var(--ui-accent)] selection:text-[var(--ui-canvas)] overflow-x-hidden">
       <PageAtmosphere />
       {/* Subtle traditional motif background watermark pattern */}
       <div 
-        className="fixed inset-0 pointer-events-none opacity-5 z-0"
+        className="royal-watermark fixed inset-0 pointer-events-none opacity-5 z-0"
         style={{
           backgroundImage: `radial-gradient(#d4af37 1px, transparent 1px)`,
           backgroundSize: "32px 32px",

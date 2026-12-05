@@ -229,14 +229,14 @@ export default function RoyalRegistrationForm() {
       {/* Decorative Title Header */}
       <div data-reveal className="page-reveal text-center space-y-3 mb-8">
         <KingdomArtwork kind="scroll" className="mx-auto mb-4 h-20 w-40 sm:h-24 sm:w-48" sizes="(min-width: 640px) 192px, 160px" />
-        <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#3a0610] border border-[#d4af37]/40 text-xs font-bold text-[#fae19c] uppercase tracking-wider">
-          <ScrollText className="w-3.5 h-3.5 text-[#d4af37]" />
+        <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[var(--ui-panel-raised)] border border-[var(--ui-accent)]/40 text-xs font-bold text-[var(--ui-heading)] uppercase tracking-wider">
+          <ScrollText className="w-3.5 h-3.5 text-[var(--ui-accent)]" />
           <span>Official Registration Portal</span>
         </div>
-        <h2 className="section-title text-[#ffffff]">
+        <h2 className="section-title text-[var(--ui-white-heading)]">
           Inscribe In The <span className="gold-text">Royal Registry</span>
         </h2>
-        <p className="section-description text-[#f6eedb]/75 max-w-2xl mx-auto">
+        <p className="section-description text-[var(--ui-text)]/75 max-w-2xl mx-auto">
           Complete this proclamation form to register your interest in joining the grand gathering of Kandy Roar 7.0.
         </p>
       </div>
@@ -244,14 +244,14 @@ export default function RoyalRegistrationForm() {
       {/* Success Modal / Digital Royal Pass */}
       {!countdown.isLive ? (
         <div className="parchment-scroll rounded-3xl p-8 sm:p-12 text-center space-y-4">
-          <h3 className="font-heading font-bold text-2xl text-[#750f24]">The Royal Registry Opens Soon</h3>
-          <p className="text-sm text-[#4a2e2b]">Registrations open soon.</p>
-          <p role="timer" aria-label="Time until registration opens" className="font-mono font-bold text-xl sm:text-3xl text-[#750f24]">
+          <h3 className="font-heading font-bold text-2xl text-[var(--ui-strong)]">The Royal Registry Opens Soon</h3>
+          <p className="text-sm text-[var(--ui-form-body)]">Registrations open soon.</p>
+          <p role="timer" aria-label="Time until registration opens" className="font-mono font-bold text-xl sm:text-3xl text-[var(--ui-strong)]">
             {countdown.days}d : {countdown.hours}h : {countdown.minutes}m : {countdown.seconds}s
           </p>
         </div>
       ) : successData ? (
-        <div className="parchment-scroll rounded-3xl p-6 sm:p-10 text-center relative overflow-hidden shadow-2xl border-4 border-[#d4af37]">
+        <div className="parchment-scroll rounded-3xl p-6 sm:p-10 text-center relative overflow-hidden shadow-2xl border-4 border-[var(--ui-accent)]">
           {/* Royal Seal Watermark with Lion Emblem */}
           <div className="absolute -top-8 -right-8 w-44 h-44 opacity-10 pointer-events-none">
             <Image
@@ -262,7 +262,7 @@ export default function RoyalRegistrationForm() {
             />
           </div>
 
-          <div className="w-32 h-20 rounded-2xl bg-gradient-to-tr from-[#580b1a] to-[#750f24] text-[#fae19c] mx-auto flex items-center justify-center p-3 mb-4 shadow-lg border-2 border-[#d4af37]">
+          <div className="theme-inverse w-32 h-20 rounded-2xl bg-gradient-to-tr from-[var(--ui-panel-hover)] to-[var(--ui-strong)] text-[var(--ui-heading)] mx-auto flex items-center justify-center p-3 mb-4 shadow-lg border-2 border-[var(--ui-accent)]">
             <Image
               src="/images/kandy-roar-logo-transparent.png"
               alt="Kandy Roar logo"
@@ -272,20 +272,20 @@ export default function RoyalRegistrationForm() {
             />
           </div>
 
-          <div className="font-heading text-2xl text-[#750f24] font-bold">
+          <div className="font-heading text-2xl text-[var(--ui-strong)] font-bold">
             Your Royal Registration Is Confirmed!
           </div>
 
-          <h3 className="font-heading text-2xl sm:text-3xl font-black text-[#210408] mt-1">
+          <h3 className="font-heading text-2xl sm:text-3xl font-black text-[var(--ui-ink)] mt-1">
             Royal Proclamation Accepted!
           </h3>
 
-          <p className="text-sm text-[#4a2e2b] max-w-lg mx-auto mt-2 leading-relaxed">
-            Welcome to the gathering, <strong className="text-[#750f24]">{successData.fullName}</strong>.
+          <p className="text-sm text-[var(--ui-form-body)] max-w-lg mx-auto mt-2 leading-relaxed">
+            Welcome to the gathering, <strong className="text-[var(--ui-strong)]">{successData.fullName}</strong>.
             Your royal inscription has been permanently entered into the records of the Kingdom of Kandy.
           </p>
           {successData.emailStatus && (
-            <p role="status" className="text-sm text-[#4a2e2b] max-w-lg mx-auto mt-3 leading-relaxed">
+            <p role="status" className="text-sm text-[var(--ui-form-body)] max-w-lg mx-auto mt-3 leading-relaxed">
               {successData.emailStatus === "sent"
                 ? `A confirmation email has been sent to ${successData.email}. Please check your inbox and Spam folder.`
                 : "Your registration is saved, but we could not send the confirmation email. Please copy and keep your registration code. You do not need to register again."}
@@ -293,8 +293,8 @@ export default function RoyalRegistrationForm() {
           )}
 
           {/* Royal Certificate Card */}
-          <div className="my-6 p-5 sm:p-6 rounded-2xl bg-white/80 border-2 border-[#c9b382] shadow-inner max-w-md mx-auto text-left relative">
-            <div className="flex flex-col sm:flex-row gap-3 justify-between items-start border-b border-[#c9b382]/50 pb-3 mb-3">
+          <div className="my-6 p-5 sm:p-6 rounded-2xl bg-white/80 border-2 border-[var(--ui-form-border)] shadow-inner max-w-md mx-auto text-left relative">
+            <div className="flex flex-col sm:flex-row gap-3 justify-between items-start border-b border-[var(--ui-form-border)]/50 pb-3 mb-3">
               <div className="flex items-center gap-2.5">
                 <div className="relative w-16 h-9 shrink-0">
                   <Image
@@ -306,28 +306,28 @@ export default function RoyalRegistrationForm() {
                   />
                 </div>
                 <div>
-                  <div className="text-[10px] uppercase tracking-wider font-bold text-[#8a650c]">Delegate Pass</div>
-                  <div className="font-heading font-black text-lg text-[#210408]">KANDY ROAR 7.0</div>
+                  <div className="text-[10px] uppercase tracking-wider font-bold text-[var(--ui-ink-accent)]">Delegate Pass</div>
+                  <div className="font-heading font-black text-lg text-[var(--ui-ink)]">KANDY ROAR 7.0</div>
                 </div>
               </div>
               <div className="sm:text-right">
-                <div className="text-[10px] uppercase tracking-wider text-[#8a650c]">Registry Code</div>
-                <div className="font-mono font-bold text-sm text-[#750f24]">{successData.registrationId}</div>
+                <div className="text-[10px] uppercase tracking-wider text-[var(--ui-ink-accent)]">Registry Code</div>
+                <div className="font-mono font-bold text-sm text-[var(--ui-strong)]">{successData.registrationId}</div>
               </div>
             </div>
 
-            <div className="space-y-1.5 text-xs text-[#2b1810]">
+            <div className="space-y-1.5 text-xs text-[var(--ui-form-text)]">
               <div><strong>Villager Name:</strong> {successData.fullName}</div>
               <div><strong>Kingdom / Entity:</strong> {successData.entity}</div>
               <div><strong>Royal Messenger:</strong> {successData.email}</div>
               <div><strong>Gathering Dates:</strong> 9th–10th January</div>
             </div>
 
-            <div className="mt-4 pt-3 border-t border-[#c9b382]/50 flex items-center justify-between">
-              <span className="text-[10px] text-[#750f24] font-bold">Royal Duty Approved</span>
+            <div className="mt-4 pt-3 border-t border-[var(--ui-form-border)]/50 flex items-center justify-between">
+              <span className="text-[10px] text-[var(--ui-strong)] font-bold">Royal Duty Approved</span>
               <button
                 onClick={handleCopyId}
-                className="inline-flex items-center gap-1.5 text-xs font-semibold px-2.5 py-1 rounded-md bg-[#23040a] text-[#fae19c] hover:bg-[#3a0610] transition-colors"
+                className="inline-flex items-center gap-1.5 text-xs font-semibold px-2.5 py-1 rounded-md bg-[var(--ui-panel)] text-[var(--ui-heading)] hover:bg-[var(--ui-panel-raised)] transition-colors"
               >
                 {copied ? <Check className="w-3.5 h-3.5 text-emerald-400" /> : <Copy className="w-3.5 h-3.5" />}
                 <span>{copied ? "Copied" : "Copy Code"}</span>
@@ -353,37 +353,37 @@ export default function RoyalRegistrationForm() {
           className="registration-wizard parchment-scroll rounded-3xl p-6 sm:p-10 lg:p-12 relative shadow-2xl space-y-8 scroll-mt-24"
         >
           {/* Scroll Header */}
-          <div className="border-b-2 border-[#c9b382] pb-6 text-center">
-            <div className="flex items-center justify-center gap-3 text-lg font-bold text-[#750f24]">
-              <div className="w-8 h-px bg-[#c9b382]" />
+          <div className="border-b-2 border-[var(--ui-form-border)] pb-6 text-center">
+            <div className="flex items-center justify-center gap-3 text-lg font-bold text-[var(--ui-strong)]">
+              <div className="w-8 h-px bg-[var(--ui-form-border)]" />
               <span className="font-heading">A Royal Invitation</span>
-              <div className="w-8 h-px bg-[#c9b382]" />
+              <div className="w-8 h-px bg-[var(--ui-form-border)]" />
             </div>
-            <h3 className="font-heading text-xl sm:text-2xl font-black text-[#210408] mt-1">
+            <h3 className="font-heading text-xl sm:text-2xl font-black text-[var(--ui-ink)] mt-1">
               Registry of the Kingdom&apos;s Villagers
             </h3>
-            <p className="text-xs sm:text-sm text-[#5a403a] max-w-xl mx-auto mt-1">
+            <p className="text-xs sm:text-sm text-[var(--ui-placeholder)] max-w-xl mx-auto mt-1">
               Fields marked with an asterisk (<span className="text-[#a51934] font-bold">*</span>) are essential
               royal requirements.
             </p>
           </div>
 
           <div>
-            <div className="mb-3 flex justify-between gap-3 text-sm font-semibold text-[#750f24]" aria-live="polite">
+            <div className="mb-3 flex justify-between gap-3 text-sm font-semibold text-[var(--ui-strong)]" aria-live="polite">
               <span>Step {step + 1} of {steps.length} · {steps[step]}</span>
               <span>{Math.round((step / steps.length) * 100)}% complete</span>
             </div>
-            <div role="progressbar" aria-label="Registration progress" aria-valuemin={0} aria-valuemax={5} aria-valuenow={step} className="h-2 overflow-hidden rounded-full bg-[#c9b382]/30">
-              <div className="h-full rounded-full bg-[#750f24] transition-[width] duration-300" style={{ width: `${step / steps.length * 100}%` }} />
+            <div role="progressbar" aria-label="Registration progress" aria-valuemin={0} aria-valuemax={5} aria-valuenow={step} className="h-2 overflow-hidden rounded-full bg-[var(--ui-form-border)]/30">
+              <div className="h-full rounded-full bg-[var(--ui-strong)] transition-[width] duration-300" style={{ width: `${step / steps.length * 100}%` }} />
             </div>
             <ol className="mt-4 hidden justify-between gap-3 sm:flex">
-              {steps.map((label, index) => <li key={label} aria-current={index === step ? "step" : undefined} className={`text-xs ${index === step ? "font-bold text-[#750f24]" : "text-[#6b4e45]"}`}>{index < step ? "✓ " : ""}{label}</li>)}
+              {steps.map((label, index) => <li key={label} aria-current={index === step ? "step" : undefined} className={`text-xs ${index === step ? "font-bold text-[var(--ui-strong)]" : "text-[var(--ui-muted)]"}`}>{index < step ? "✓ " : ""}{label}</li>)}
             </ol>
           </div>
 
           {/* Error Banner */}
           {errorMsg && (
-            <div className="p-4 rounded-xl bg-[#ffd9df] border-2 border-[#a51934] text-[#750f24] text-xs sm:text-sm flex items-center gap-3 animate-shake">
+            <div className="p-4 rounded-xl bg-[#ffd9df] border-2 border-[#a51934] text-[var(--ui-strong)] text-xs sm:text-sm flex items-center gap-3 animate-shake">
               <AlertCircle className="w-5 h-5 flex-shrink-0 text-[#a51934]" />
               <div className="font-semibold">{errorMsg}</div>
             </div>
@@ -391,18 +391,18 @@ export default function RoyalRegistrationForm() {
 
           {/* SECTION 1: IDENTITY OF THE VILLAGER */}
           <fieldset hidden={step !== 0} disabled={step !== 0 || isSubmitting} className="space-y-6">
-            <div className="flex items-center gap-2 text-[#750f24] font-heading font-bold text-sm sm:text-base border-b border-[#c9b382]/60 pb-1.5">
-              <User className="w-4 h-4 text-[#750f24]" />
+            <div className="flex items-center gap-2 text-[var(--ui-strong)] font-heading font-bold text-sm sm:text-base border-b border-[var(--ui-form-border)]/60 pb-1.5">
+              <User className="w-4 h-4 text-[var(--ui-strong)]" />
               <span data-step-heading tabIndex={-1}>Let’s start with you</span>
             </div>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               {/* Full Name */}
               <div className="sm:col-span-2 space-y-1">
-                <label htmlFor="registry-fullName" className="block text-xs font-bold text-[#2b1810]">
+                <label htmlFor="registry-fullName" className="block text-xs font-bold text-[var(--ui-form-text)]">
                   Full name <span className="text-[#a51934]">*</span>
                 </label>
-                <p className="text-[11px] text-[#6b4e45]">Use your full name as it appears on your NIC.</p>
+                <p className="text-[11px] text-[var(--ui-muted)]">Use your full name as it appears on your NIC.</p>
                 <input
                   id="registry-fullName" type="text"
                   name="fullName"
@@ -410,16 +410,16 @@ export default function RoyalRegistrationForm() {
                   value={formData.fullName}
                   onChange={handleChange}
                   placeholder="e.g. Bandara Senanayake"
-                  className="w-full px-3.5 py-2.5 rounded-xl bg-white border border-[#c9b382] focus:border-[#750f24] focus:ring-2 focus:ring-[#750f24]/20 text-sm text-[#210408] outline-none transition-all"
+                  className="w-full px-3.5 py-2.5 rounded-xl bg-white border border-[var(--ui-form-border)] focus:border-[var(--ui-strong)] focus:ring-2 focus:ring-[var(--ui-strong)]/20 text-sm text-[var(--ui-ink)] outline-none transition-all"
                 />
               </div>
 
               {/* NIC Number */}
               <div className="space-y-1">
-                <label htmlFor="registry-nic" className="block text-xs font-bold text-[#2b1810]">
+                <label htmlFor="registry-nic" className="block text-xs font-bold text-[var(--ui-form-text)]">
                   NIC number <span className="text-[#a51934]">*</span>
                 </label>
-                <p className="text-[11px] text-[#6b4e45]">Your national identity card number.</p>
+                <p className="text-[11px] text-[var(--ui-muted)]">Your national identity card number.</p>
                 <input
                   id="registry-nic" type="text"
                   name="nic"
@@ -427,13 +427,13 @@ export default function RoyalRegistrationForm() {
                   value={formData.nic}
                   onChange={handleChange}
                   placeholder="e.g. 200212345678 or 991234567V"
-                  className="w-full px-3.5 py-2.5 rounded-xl bg-white border border-[#c9b382] focus:border-[#750f24] focus:ring-2 focus:ring-[#750f24]/20 text-sm text-[#210408] outline-none transition-all"
+                  className="w-full px-3.5 py-2.5 rounded-xl bg-white border border-[var(--ui-form-border)] focus:border-[var(--ui-strong)] focus:ring-2 focus:ring-[var(--ui-strong)]/20 text-sm text-[var(--ui-ink)] outline-none transition-all"
                 />
               </div>
 
               {/* Date of Birth */}
               <div className="space-y-1">
-                <label htmlFor="registry-dob" className="block text-xs font-bold text-[#2b1810]">
+                <label htmlFor="registry-dob" className="block text-xs font-bold text-[var(--ui-form-text)]">
                   Date of birth <span className="text-[#a51934]">*</span>
                 </label>
                 
@@ -443,13 +443,13 @@ export default function RoyalRegistrationForm() {
                   required
                   value={formData.dob}
                   onChange={handleChange}
-                  className="w-full px-3.5 py-2.5 rounded-xl bg-white border border-[#c9b382] focus:border-[#750f24] focus:ring-2 focus:ring-[#750f24]/20 text-sm text-[#210408] outline-none transition-all"
+                  className="w-full px-3.5 py-2.5 rounded-xl bg-white border border-[var(--ui-form-border)] focus:border-[var(--ui-strong)] focus:ring-2 focus:ring-[var(--ui-strong)]/20 text-sm text-[var(--ui-ink)] outline-none transition-all"
                 />
               </div>
 
               {/* Permanent Home Address */}
               <div className="sm:col-span-2 space-y-1">
-                <label htmlFor="registry-address" className="block text-xs font-bold text-[#2b1810]">
+                <label htmlFor="registry-address" className="block text-xs font-bold text-[var(--ui-form-text)]">
                   Permanent home address <span className="text-[#a51934]">*</span>
                 </label>
                 
@@ -460,7 +460,7 @@ export default function RoyalRegistrationForm() {
                   value={formData.address}
                   onChange={handleChange}
                   placeholder="e.g. No. 45, Temple Road, Kandy"
-                  className="w-full px-3.5 py-2 rounded-xl bg-white border border-[#c9b382] focus:border-[#750f24] focus:ring-2 focus:ring-[#750f24]/20 text-sm text-[#210408] outline-none transition-all resize-none"
+                  className="w-full px-3.5 py-2 rounded-xl bg-white border border-[var(--ui-form-border)] focus:border-[var(--ui-strong)] focus:ring-2 focus:ring-[var(--ui-strong)]/20 text-sm text-[var(--ui-ink)] outline-none transition-all resize-none"
                 />
               </div>
             </div>
@@ -468,18 +468,18 @@ export default function RoyalRegistrationForm() {
 
           {/* SECTION 2: ROYAL MESSENGERS (COMMUNICATIONS) */}
           <fieldset hidden={step !== 1} disabled={step !== 1 || isSubmitting} className="space-y-6">
-            <div className="flex items-center gap-2 text-[#750f24] font-heading font-bold text-sm sm:text-base border-b border-[#c9b382]/60 pb-1.5">
-              <Mail className="w-4 h-4 text-[#750f24]" />
+            <div className="flex items-center gap-2 text-[var(--ui-strong)] font-heading font-bold text-sm sm:text-base border-b border-[var(--ui-form-border)]/60 pb-1.5">
+              <Mail className="w-4 h-4 text-[var(--ui-strong)]" />
               <span data-step-heading tabIndex={-1}>How can we reach you?</span>
             </div>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               {/* Email */}
               <div className="space-y-1">
-                <label htmlFor="registry-email" className="block text-xs font-bold text-[#2b1810]">
+                <label htmlFor="registry-email" className="block text-xs font-bold text-[var(--ui-form-text)]">
                   Email address <span className="text-[#a51934]">*</span>
                 </label>
-                <p className="text-[11px] text-[#6b4e45]">Event updates will be sent here.</p>
+                <p className="text-[11px] text-[var(--ui-muted)]">Event updates will be sent here.</p>
                 <input
                   id="registry-email" type="email"
                   name="email"
@@ -487,16 +487,16 @@ export default function RoyalRegistrationForm() {
                   value={formData.email}
                   onChange={handleChange}
                   placeholder="e.g. apurwa.fernando@aiesec.net"
-                  className="w-full px-3.5 py-2.5 rounded-xl bg-white border border-[#c9b382] focus:border-[#750f24] focus:ring-2 focus:ring-[#750f24]/20 text-sm text-[#210408] outline-none transition-all"
+                  className="w-full px-3.5 py-2.5 rounded-xl bg-white border border-[var(--ui-form-border)] focus:border-[var(--ui-strong)] focus:ring-2 focus:ring-[var(--ui-strong)]/20 text-sm text-[var(--ui-ink)] outline-none transition-all"
                 />
               </div>
 
               {/* WhatsApp Contact */}
               <div className="space-y-1">
-                <label htmlFor="registry-phone" className="block text-xs font-bold text-[#2b1810]">
+                <label htmlFor="registry-phone" className="block text-xs font-bold text-[var(--ui-form-text)]">
                   Contact number (WhatsApp preferred) <span className="text-[#a51934]">*</span>
                 </label>
-                <p className="text-[11px] text-[#6b4e45]">Include your country code if outside Sri Lanka.</p>
+                <p className="text-[11px] text-[var(--ui-muted)]">Include your country code if outside Sri Lanka.</p>
                 <input
                   id="registry-phone" type="tel"
                   name="phone"
@@ -504,7 +504,7 @@ export default function RoyalRegistrationForm() {
                   value={formData.phone}
                   onChange={handleChange}
                   placeholder="e.g. 077 123 4567"
-                  className="w-full px-3.5 py-2.5 rounded-xl bg-white border border-[#c9b382] focus:border-[#750f24] focus:ring-2 focus:ring-[#750f24]/20 text-sm text-[#210408] outline-none transition-all"
+                  className="w-full px-3.5 py-2.5 rounded-xl bg-white border border-[var(--ui-form-border)] focus:border-[var(--ui-strong)] focus:ring-2 focus:ring-[var(--ui-strong)]/20 text-sm text-[var(--ui-ink)] outline-none transition-all"
                 />
               </div>
             </div>
@@ -512,15 +512,15 @@ export default function RoyalRegistrationForm() {
 
           {/* SECTION 3: ACADEMIC REALM & ENTITY */}
           <fieldset hidden={step !== 2} disabled={step !== 2 || isSubmitting} className="space-y-6">
-            <div className="flex items-center gap-2 text-[#750f24] font-heading font-bold text-sm sm:text-base border-b border-[#c9b382]/60 pb-1.5">
-              <GraduationCap className="w-4 h-4 text-[#750f24]" />
+            <div className="flex items-center gap-2 text-[var(--ui-strong)] font-heading font-bold text-sm sm:text-base border-b border-[var(--ui-form-border)]/60 pb-1.5">
+              <GraduationCap className="w-4 h-4 text-[var(--ui-strong)]" />
               <span data-step-heading tabIndex={-1}>Your university & entity</span>
             </div>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               {/* AIESEC Entity */}
               <div className="space-y-1">
-                <label htmlFor="registry-entity" className="block text-xs font-bold text-[#2b1810]">
+                <label htmlFor="registry-entity" className="block text-xs font-bold text-[var(--ui-form-text)]">
                   AIESEC entity <span className="text-[#a51934]">*</span>
                 </label>
                 
@@ -529,7 +529,7 @@ export default function RoyalRegistrationForm() {
                   required
                   value={formData.entity}
                   onChange={handleChange}
-                  className="w-full px-3.5 py-2.5 rounded-xl bg-white border border-[#c9b382] focus:border-[#750f24] focus:ring-2 focus:ring-[#750f24]/20 text-sm text-[#210408] outline-none transition-all"
+                  className="w-full px-3.5 py-2.5 rounded-xl bg-white border border-[var(--ui-form-border)] focus:border-[var(--ui-strong)] focus:ring-2 focus:ring-[var(--ui-strong)]/20 text-sm text-[var(--ui-ink)] outline-none transition-all"
                 >
                   <option value="">-- Choose your Entity --</option>
                   {entityOptions.map((opt) => (
@@ -547,14 +547,14 @@ export default function RoyalRegistrationForm() {
                     placeholder="Specify other AIESEC entity..."
                     value={formData.entityOther}
                     onChange={handleChange}
-                    className="w-full mt-2 px-3.5 py-2 rounded-xl bg-white border border-[#c9b382] text-xs text-[#210408] outline-none"
+                    className="w-full mt-2 px-3.5 py-2 rounded-xl bg-white border border-[var(--ui-form-border)] text-xs text-[var(--ui-ink)] outline-none"
                   />
                 )}
               </div>
 
               {/* Faculty */}
               <div className="space-y-1">
-                <label htmlFor="registry-faculty" className="block text-xs font-bold text-[#2b1810]">
+                <label htmlFor="registry-faculty" className="block text-xs font-bold text-[var(--ui-form-text)]">
                   Faculty <span className="text-[#a51934]">*</span>
                 </label>
                 
@@ -563,7 +563,7 @@ export default function RoyalRegistrationForm() {
                   required
                   value={formData.faculty}
                   onChange={handleChange}
-                  className="w-full px-3.5 py-2.5 rounded-xl bg-white border border-[#c9b382] focus:border-[#750f24] focus:ring-2 focus:ring-[#750f24]/20 text-sm text-[#210408] outline-none transition-all"
+                  className="w-full px-3.5 py-2.5 rounded-xl bg-white border border-[var(--ui-form-border)] focus:border-[var(--ui-strong)] focus:ring-2 focus:ring-[var(--ui-strong)]/20 text-sm text-[var(--ui-ink)] outline-none transition-all"
                 >
                   <option value="">-- Choose your Faculty --</option>
                   {facultyOptions.map((fac) => (
@@ -581,14 +581,14 @@ export default function RoyalRegistrationForm() {
                     placeholder="Specify other faculty / institute..."
                     value={formData.facultyOther}
                     onChange={handleChange}
-                    className="w-full mt-2 px-3.5 py-2 rounded-xl bg-white border border-[#c9b382] text-xs text-[#210408] outline-none"
+                    className="w-full mt-2 px-3.5 py-2 rounded-xl bg-white border border-[var(--ui-form-border)] text-xs text-[var(--ui-ink)] outline-none"
                   />
                 )}
               </div>
 
               {/* University Reg Number */}
               <div className="sm:col-span-2 space-y-1">
-                <label htmlFor="registry-uniRegNo" className="block text-xs font-bold text-[#2b1810]">
+                <label htmlFor="registry-uniRegNo" className="block text-xs font-bold text-[var(--ui-form-text)]">
                   University registration number (optional)
                 </label>
                 
@@ -598,7 +598,7 @@ export default function RoyalRegistrationForm() {
                   value={formData.uniRegNo}
                   onChange={handleChange}
                   placeholder="e.g. S/19/452 or E/20/103 (optional)"
-                  className="w-full px-3.5 py-2.5 rounded-xl bg-white border border-[#c9b382] focus:border-[#750f24] focus:ring-2 focus:ring-[#750f24]/20 text-sm text-[#210408] outline-none transition-all"
+                  className="w-full px-3.5 py-2.5 rounded-xl bg-white border border-[var(--ui-form-border)] focus:border-[var(--ui-strong)] focus:ring-2 focus:ring-[var(--ui-strong)]/20 text-sm text-[var(--ui-ink)] outline-none transition-all"
                 />
               </div>
             </div>
@@ -606,15 +606,15 @@ export default function RoyalRegistrationForm() {
 
           {/* SECTION 4: ROYAL DUTIES & COUNCIL */}
           <fieldset hidden={step !== 3} disabled={step !== 3 || isSubmitting} className="space-y-6">
-            <div className="flex items-center gap-2 text-[#750f24] font-heading font-bold text-sm sm:text-base border-b border-[#c9b382]/60 pb-1.5">
-              <Briefcase className="w-4 h-4 text-[#750f24]" />
+            <div className="flex items-center gap-2 text-[var(--ui-strong)] font-heading font-bold text-sm sm:text-base border-b border-[var(--ui-form-border)]/60 pb-1.5">
+              <Briefcase className="w-4 h-4 text-[var(--ui-strong)]" />
               <span data-step-heading tabIndex={-1}>Your role in AIESEC</span>
             </div>
 
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
               {/* Front Office */}
               <div className="space-y-1">
-                <label htmlFor="registry-frontOffice" className="block text-xs font-bold text-[#2b1810]">
+                <label htmlFor="registry-frontOffice" className="block text-xs font-bold text-[var(--ui-form-text)]">
                   Front Office <span className="text-[#a51934]">*</span>
                 </label>
                 
@@ -623,7 +623,7 @@ export default function RoyalRegistrationForm() {
                   required
                   value={formData.frontOffice}
                   onChange={handleChange}
-                  className="w-full px-3 py-2.5 rounded-xl bg-white border border-[#c9b382] focus:border-[#750f24] focus:ring-2 focus:ring-[#750f24]/20 text-sm text-[#210408] outline-none transition-all"
+                  className="w-full px-3 py-2.5 rounded-xl bg-white border border-[var(--ui-form-border)] focus:border-[var(--ui-strong)] focus:ring-2 focus:ring-[var(--ui-strong)]/20 text-sm text-[var(--ui-ink)] outline-none transition-all"
                 >
                   <option value="">-- Choose Front Office --</option>
                   {frontOfficeOptions.map((fo) => (
@@ -636,7 +636,7 @@ export default function RoyalRegistrationForm() {
 
               {/* Back Office */}
               <div className="space-y-1">
-                <label htmlFor="registry-backOffice" className="block text-xs font-bold text-[#2b1810]">
+                <label htmlFor="registry-backOffice" className="block text-xs font-bold text-[var(--ui-form-text)]">
                   Back Office <span className="text-[#a51934]">*</span>
                 </label>
                 
@@ -645,7 +645,7 @@ export default function RoyalRegistrationForm() {
                   required
                   value={formData.backOffice}
                   onChange={handleChange}
-                  className="w-full px-3 py-2.5 rounded-xl bg-white border border-[#c9b382] focus:border-[#750f24] focus:ring-2 focus:ring-[#750f24]/20 text-sm text-[#210408] outline-none transition-all"
+                  className="w-full px-3 py-2.5 rounded-xl bg-white border border-[var(--ui-form-border)] focus:border-[var(--ui-strong)] focus:ring-2 focus:ring-[var(--ui-strong)]/20 text-sm text-[var(--ui-ink)] outline-none transition-all"
                 >
                   <option value="">-- Choose Back Office --</option>
                   {backOfficeOptions.map((bo) => (
@@ -658,7 +658,7 @@ export default function RoyalRegistrationForm() {
 
               {/* Position */}
               <div className="space-y-1">
-                <label htmlFor="registry-position" className="block text-xs font-bold text-[#2b1810]">
+                <label htmlFor="registry-position" className="block text-xs font-bold text-[var(--ui-form-text)]">
                   Current position <span className="text-[#a51934]">*</span>
                 </label>
                 
@@ -667,7 +667,7 @@ export default function RoyalRegistrationForm() {
                   required
                   value={formData.position}
                   onChange={handleChange}
-                  className="w-full px-3 py-2.5 rounded-xl bg-white border border-[#c9b382] focus:border-[#750f24] focus:ring-2 focus:ring-[#750f24]/20 text-sm text-[#210408] outline-none transition-all"
+                  className="w-full px-3 py-2.5 rounded-xl bg-white border border-[var(--ui-form-border)] focus:border-[var(--ui-strong)] focus:ring-2 focus:ring-[var(--ui-strong)]/20 text-sm text-[var(--ui-ink)] outline-none transition-all"
                 >
                   <option value="">-- Choose Position --</option>
                   {positionOptions.map((pos) => (
@@ -682,18 +682,18 @@ export default function RoyalRegistrationForm() {
 
           {/* SECTION 5: EMERGENCY CONTACT & MESSAGE */}
           <fieldset hidden={step !== 4} disabled={step !== 4 || isSubmitting} className="space-y-6">
-            <div className="flex items-center gap-2 text-[#750f24] font-heading font-bold text-sm sm:text-base border-b border-[#c9b382]/60 pb-1.5">
-              <ShieldAlert className="w-4 h-4 text-[#750f24]" />
+            <div className="flex items-center gap-2 text-[var(--ui-strong)] font-heading font-bold text-sm sm:text-base border-b border-[var(--ui-form-border)]/60 pb-1.5">
+              <ShieldAlert className="w-4 h-4 text-[var(--ui-strong)]" />
               <span data-step-heading tabIndex={-1}>One last thing: emergency contact</span>
             </div>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               {/* Emergency Contact Person */}
               <div className="space-y-1">
-                <label htmlFor="registry-emergencyName" className="block text-xs font-bold text-[#2b1810]">
+                <label htmlFor="registry-emergencyName" className="block text-xs font-bold text-[var(--ui-form-text)]">
                   Emergency contact name <span className="text-[#a51934]">*</span>
                 </label>
-                <p className="text-[11px] text-[#6b4e45]">A parent, guardian, sibling, or someone you trust.</p>
+                <p className="text-[11px] text-[var(--ui-muted)]">A parent, guardian, sibling, or someone you trust.</p>
                 <input
                   id="registry-emergencyName" type="text"
                   name="emergencyName"
@@ -701,13 +701,13 @@ export default function RoyalRegistrationForm() {
                   value={formData.emergencyName}
                   onChange={handleChange}
                   placeholder="e.g. Parent / Guardian / Sibling Name"
-                  className="w-full px-3.5 py-2.5 rounded-xl bg-white border border-[#c9b382] focus:border-[#750f24] focus:ring-2 focus:ring-[#750f24]/20 text-sm text-[#210408] outline-none transition-all"
+                  className="w-full px-3.5 py-2.5 rounded-xl bg-white border border-[var(--ui-form-border)] focus:border-[var(--ui-strong)] focus:ring-2 focus:ring-[var(--ui-strong)]/20 text-sm text-[var(--ui-ink)] outline-none transition-all"
                 />
               </div>
 
               {/* Emergency Contact Number */}
               <div className="space-y-1">
-                <label htmlFor="registry-emergencyPhone" className="block text-xs font-bold text-[#2b1810]">
+                <label htmlFor="registry-emergencyPhone" className="block text-xs font-bold text-[var(--ui-form-text)]">
                   Emergency contact phone <span className="text-[#a51934]">*</span>
                 </label>
                 
@@ -718,16 +718,16 @@ export default function RoyalRegistrationForm() {
                   value={formData.emergencyPhone}
                   onChange={handleChange}
                   placeholder="e.g. 071 987 6543"
-                  className="w-full px-3.5 py-2.5 rounded-xl bg-white border border-[#c9b382] focus:border-[#750f24] focus:ring-2 focus:ring-[#750f24]/20 text-sm text-[#210408] outline-none transition-all"
+                  className="w-full px-3.5 py-2.5 rounded-xl bg-white border border-[var(--ui-form-border)] focus:border-[var(--ui-strong)] focus:ring-2 focus:ring-[var(--ui-strong)]/20 text-sm text-[var(--ui-ink)] outline-none transition-all"
                 />
               </div>
 
               {/* Message to Court */}
               <div className="sm:col-span-2 space-y-1">
-                <label htmlFor="registry-message" className="block text-xs font-bold text-[#2b1810]">
+                <label htmlFor="registry-message" className="block text-xs font-bold text-[var(--ui-form-text)]">
                   Anything else we should know? (optional)
                 </label>
-                <p className="text-[11px] text-[#6b4e45]">
+                <p className="text-[11px] text-[var(--ui-muted)]">
                   Is there anything else you&apos;d like the royal court to know before your arrival? (Dietary needs, expectations, or thoughts)
                 </p>
                 <textarea
@@ -736,21 +736,21 @@ export default function RoyalRegistrationForm() {
                   value={formData.message}
                   onChange={handleChange}
                   placeholder="e.g. Excited for the 10th year celebration! Vegetarian dietary preference."
-                  className="w-full px-3.5 py-2 rounded-xl bg-white border border-[#c9b382] focus:border-[#750f24] focus:ring-2 focus:ring-[#750f24]/20 text-sm text-[#210408] outline-none transition-all resize-none"
+                  className="w-full px-3.5 py-2 rounded-xl bg-white border border-[var(--ui-form-border)] focus:border-[var(--ui-strong)] focus:ring-2 focus:ring-[var(--ui-strong)]/20 text-sm text-[var(--ui-ink)] outline-none transition-all resize-none"
                 />
               </div>
             </div>
           </fieldset>
 
           {/* Submit Button & Assurance */}
-          <div className="pt-4 border-t-2 border-[#c9b382] flex flex-col sm:flex-row items-center justify-between gap-4">
-            <div className="text-xs text-[#5a403a] flex items-center gap-2">
-              <ShieldCheck className="w-4 h-4 text-[#750f24]" />
+          <div className="pt-4 border-t-2 border-[var(--ui-form-border)] flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div className="text-xs text-[var(--ui-placeholder)] flex items-center gap-2">
+              <ShieldCheck className="w-4 h-4 text-[var(--ui-strong)]" />
               <span>Your details are kept within AIESEC in Kandy.</span>
             </div>
 
             <div className="flex w-full items-center gap-3 sm:w-auto">
-            {step > 0 && <button type="button" disabled={isSubmitting} onClick={() => goToStep(step - 1)} className="rounded-full border border-[#750f24]/30 px-6 py-3 text-sm font-bold text-[#750f24] hover:bg-[#750f24]/5 disabled:opacity-50">Back</button>}
+            {step > 0 && <button type="button" disabled={isSubmitting} onClick={() => goToStep(step - 1)} className="rounded-full border border-[var(--ui-strong)]/30 px-6 py-3 text-sm font-bold text-[var(--ui-strong)] hover:bg-[var(--ui-strong)]/5 disabled:opacity-50">Back</button>}
             <button
               type="submit"
               disabled={isSubmitting}
@@ -758,7 +758,7 @@ export default function RoyalRegistrationForm() {
             >
               {isSubmitting ? (
                 <>
-                  <RefreshCw className="w-4 h-4 animate-spin text-[#210408]" />
+                  <RefreshCw className="w-4 h-4 animate-spin text-[var(--ui-ink)]" />
                   <span>Recording Inscription...</span>
                 </>
               ) : (

@@ -9,6 +9,7 @@
     "test:payments": "node scripts/test-payments.mjs",
     "test:receipt-form": "node --test scripts/test-payment-api.mjs scripts/test-payment-script.mjs",
     "test:payment-script": "node --test scripts/test-payment-script.mjs",
+    "test:theme": "node --test scripts/test-site-theme.mjs",
     "lint": "eslint"
   },
   "dependencies": {

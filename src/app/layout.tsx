@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Cinzel, Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
+import WinterAtmosphere from "@/components/WinterAtmosphere";
 
 const cinzel = Cinzel({
   variable: "--font-heading",
@@ -48,7 +49,8 @@ export default function RootLayout({
       lang="en"
       className={`${cinzel.variable} ${jakarta.variable} scroll-smooth`}
     >
-      <body className="min-h-screen bg-[#110609] text-[#f6eedb] font-sans antialiased selection:bg-[#d4af37] selection:text-[#110609]">
+      <body className="min-h-screen bg-[var(--ui-canvas)] text-[var(--ui-text)] font-sans antialiased selection:bg-[var(--ui-accent)] selection:text-[var(--ui-canvas)]">
+        <WinterAtmosphere />
         {children}
       </body>
     </html>
