@@ -40,7 +40,7 @@ export default function Hero({ onRegisterClick }: HeroProps) {
               className="mx-auto h-auto w-full max-w-64 drop-shadow-[0_12px_40px_rgba(212,175,55,0.1)] sm:max-w-80 lg:mx-0"
             />
 
-            <div className="flex justify-center lg:justify-start"><ThemeSwitch /></div>
+            <div className="flex justify-center lg:absolute lg:right-8 lg:top-0 lg:z-20"><ThemeSwitch /></div>
 
             <div className="space-y-3">
               <p className="christmas-greeting"><Snowflake aria-hidden="true" className="h-5 w-5" />Christmas in the Kingdom<Snowflake aria-hidden="true" className="h-5 w-5" /></p>
