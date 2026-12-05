@@ -31,8 +31,7 @@ const eb: Group[] = [
 ];
 
 const oc: Group[] = [
-  { title: "Organizing Committee President", members: [portrait("Apurwa", "OCP", apurwaPortrait)] },
-  { title: "Finance", members: [portrait("Apurwa", "OCVP Finance", apurwaPortrait)] },
+  { title: "Organizing Committee President", members: [portrait("Apurwa", "OCP and OCVP Finance", apurwaPortrait)] },
   { title: "Delegate Experience", members: [portrait("Kavishka", "OCVP"), portrait("Roneth", "OCM"), portrait("Vidunika", "OCM"), portrait("Dilshini", "OCM")] },
   { title: "Marketing", members: [portrait("Hansani", "OCVP"), portrait("Hindujjah", "OCVP"), portrait("Kavithanjali", "OCM"), portrait("Dinuja", "OCM")] },
   { title: "External Relations", members: [portrait("Nethmi", "OCVP"), portrait("Sineka", "OCVP"), portrait("Dilshan", "OCM"), portrait("Shakthi", "OCM"), portrait("Tanya", "OCM")] },
