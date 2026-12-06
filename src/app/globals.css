@@ -510,43 +510,6 @@ body {
 
 .site-surface { background-color: transparent; }
 
-.royal-silk {
-  position: fixed;
-  inset: 0;
-  z-index: 0;
-  pointer-events: none;
-  overflow: hidden;
-  background: url("/images/royal-silk-backdrop.svg") center / cover no-repeat;
-}
-
-.royal-silk::before {
-  content: "";
-  position: absolute;
-  inset: 6.5rem clamp(0.75rem, 3vw, 3rem) 1.25rem;
-  background:
-    url("/images/kandyan-border-motif.svg") center top / 96px 20px repeat-x,
-    url("/images/kandyan-border-motif.svg") center bottom / 96px 20px repeat-x,
-    url("/images/kandyan-border-motif-vertical.svg") left center / 20px 96px repeat-y,
-    url("/images/kandyan-border-motif-vertical.svg") right center / 20px 96px repeat-y;
-  opacity: 0.24;
-}
-
-.royal-silk::after {
-  content: "";
-  position: absolute;
-  top: 48%;
-  left: 75%;
-  width: clamp(18rem, 32vw, 32rem);
-  aspect-ratio: 1;
-  transform: translate(-50%, -50%);
-  border-radius: 50%;
-  /* Reuse the lion from the original transparent logo, clipped to its crest. */
-  background: url("/images/kandy-roar-logo-transparent.png") left top / 225% auto no-repeat;
-  opacity: 0.045;
-}
-
-[data-theme="christmas"] .royal-silk { display: none; }
-
 .winter-scene {
   position: fixed;
   inset: 0;
@@ -690,9 +653,6 @@ body {
 }
 
 @media (max-width: 639px) {
-  .royal-silk { background-position: 60% center; }
-  .royal-silk::before { inset: 6rem 0.5rem 0.75rem; background-size: 72px 15px, 72px 15px, 15px 72px, 15px 72px; opacity: 0.18; }
-  .royal-silk::after { left: 70%; opacity: 0.03; }
   .winter-snowflake-extra { display: none; }
   .winter-landscape { background-size: auto 80%; }
 }

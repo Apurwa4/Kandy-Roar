@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Cinzel, Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
 import WinterAtmosphere from "@/components/WinterAtmosphere";
+import RoyalBackdrop from "@/components/RoyalBackdrop";
 
 const cinzel = Cinzel({
   variable: "--font-heading",
@@ -50,7 +51,7 @@ export default function RootLayout({
       className={`${cinzel.variable} ${jakarta.variable} scroll-smooth`}
     >
       <body className="min-h-screen bg-[var(--ui-canvas)] text-[var(--ui-text)] font-sans antialiased selection:bg-[var(--ui-accent)] selection:text-[var(--ui-canvas)]">
-        <div aria-hidden="true" className="royal-silk" />
+        <RoyalBackdrop />
         <WinterAtmosphere />
         {children}
       </body>

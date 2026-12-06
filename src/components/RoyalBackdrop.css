@@ -1,0 +1,29 @@
+.royal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+  background: url("/images/royal-silk-backdrop.svg") center / cover no-repeat;
+}
+
+.royal-architecture {
+  position: absolute;
+  inset: 9% 0 0;
+  background: url("/images/royal-architecture-outline.svg") center / min(1600px, 112vw) auto no-repeat;
+  opacity: 0.12;
+}
+
+[data-theme="christmas"] .royal-backdrop {
+  display: none;
+}
+
+@media (max-width: 639px) {
+  .royal-backdrop { background-position: 60% center; }
+  .royal-architecture {
+    inset: 12% 0 0;
+    background-size: auto 70%;
+    background-position: 52% center;
+    opacity: 0.085;
+  }
+}

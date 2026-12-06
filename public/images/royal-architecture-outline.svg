@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="940" viewBox="0 0 1600 940" fill="none">
+  <defs>
+    <g id="column" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0 0H42V11H0ZM6 11H36L32 28H10L6 11ZM12 28H30V192H12V28ZM8 192H34V203H8ZM1 203H41V213H1Z"/>
+      <path d="M18 34V185M25 34V185M13 20H29" opacity=".5"/>
+    </g>
+    <g id="frieze"><path d="M0 42V22a17 17 0 0 1 34 0v20M-5 47H39M5 42V23a12 12 0 0 1 24 0v19"/></g>
+    <g id="lotus" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0 17C-11 5-10-8 0-20 10-8 11 5 0 17ZM0 17C-16 15-27 4-23-11-8-8 0 4 0 17ZM0 17C16 15 27 4 23-11 8-8 0 4 0 17ZM-21 23H21M-12 28H12"/>
+    </g>
+    <g id="cloud" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0 47H154C151 34 139 29 126 32 121 12 98 3 80 17 63-7 28 4 26 29 13 28 2 35 0 47Z"/>
+      <path d="M38 55H89M101 55H139" opacity=".6"/>
+    </g>
+    <linearGradient id="lineGold" x1="800" y1="80" x2="800" y2="820" gradientUnits="userSpaceOnUse"><stop stop-color="#fae19c"/><stop offset=".45" stop-color="#d4af37"/><stop offset="1" stop-color="#d4af37" stop-opacity=".5"/></linearGradient>
+  </defs>
+
+  <!-- Architecture-only illustration: tiered pavilion, colonnades and steps. -->
+  <g stroke="url(#lineGold)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <!-- The central roof rises in tiers, with curved carved eaves. -->
+    <path d="M778 119 800 77 822 119M785 104H815M781 112H819M773 124H827M767 134H833"/>
+    <path d="M661 140C648 140 641 132 645 120 627 131 635 158 653 162H947C965 158 973 131 955 120 959 132 952 140 939 140H661Z"/>
+    <path d="M657 163H943V181H657ZM668 181H932V198H668M650 199H950V212H650Z"/>
+    <path d="M681 214V236M706 214V236M894 214V236M919 214V236M663 238H937V252H663Z"/>
+    <path d="M675 253 655 284H945L925 253M666 271H934M641 285H959V300H641Z"/>
+    <path d="M662 301V330M689 301V330M715 301V330M885 301V330M911 301V330M938 301V330"/>
+    <path d="M649 332H951V346H649ZM659 347 641 373H959L941 347M650 361H950M633 374H967V390H633Z"/>
+
+    <!-- Arched medallion at the center of the pavilion. -->
+    <path d="M760 198V179a40 40 0 0 1 80 0v19M771 198V180a29 29 0 0 1 58 0v18M781 198V181a19 19 0 0 1 38 0v17"/>
+    <path d="M745 237V230a55 55 0 0 1 110 0v7M757 237V230a43 43 0 0 1 86 0v7M768 237V230a32 32 0 0 1 64 0v7"/>
+
+    <!-- Long low rooflines and their carved fascia. -->
+    <path d="M175 389H634M966 389H1425M178 390 163 415H634M966 415H1437L1422 390"/>
+    <path d="M164 416H634M966 416H1436M145 432H634M966 432H1455M145 432V446H634M966 446H1455V432M156 448H633M967 448H1444"/>
+    <path d="M196 401V416M224 401V416M1376 401V416M1404 401V416"/>
+
+    <!-- Repeated open columns match the light outline style of the reference. -->
+    <g transform="translate(169 450)"><use href="#column"/><use href="#column" x="82"/><use href="#column" x="164"/><use href="#column" x="246"/><use href="#column" x="328"/></g>
+    <g transform="translate(1061 450)"><use href="#column"/><use href="#column" x="82"/><use href="#column" x="164"/><use href="#column" x="246"/><use href="#column" x="328"/></g>
+    <path d="M158 664H613M987 664H1442M145 677H613M987 677H1455M145 677V691H613M987 691H1455V677"/>
+
+    <!-- Carved front portal, with a clear central opening and no figures. -->
+    <path d="M632 391V729M968 391V729M648 394V727M952 394V727M669 392V715M931 392V715"/>
+    <path d="M678 714V409H922V714M695 714V427H905V714M713 714V445H887V714M732 714V463H868V714"/>
+    <path d="M741 711V474H859V711M800 475V709" opacity=".45"/>
+    <path d="M632 392H968M663 398H937M612 731H988V745H612ZM599 746H1001V760H599Z"/>
+    <use href="#lotus" transform="translate(800 363) scale(.7)"/>
+    <path d="M608 438V491M992 438V491M602 430H614V438H602ZM986 430H998V438H986ZM600 491H616V503H600ZM984 491H1000V503H984Z"/>
+
+    <!-- Arched frieze, stone plinth and broad entrance steps. -->
+    <g transform="translate(170 699)"><use href="#frieze"/><use href="#frieze" x="63"/><use href="#frieze" x="126"/><use href="#frieze" x="189"/><use href="#frieze" x="252"/><use href="#frieze" x="315"/><use href="#frieze" x="378"/></g>
+    <g transform="translate(1018 699)"><use href="#frieze"/><use href="#frieze" x="63"/><use href="#frieze" x="126"/><use href="#frieze" x="189"/><use href="#frieze" x="252"/><use href="#frieze" x="315"/><use href="#frieze" x="378"/></g>
+    <path d="M133 750H599M1001 750H1467M120 764H599M1001 764H1480M120 764V779H575M1025 779H1480V764M101 794H551M1049 794H1499M101 794V807H527M1073 807H1499V794"/>
+    <path d="M596 761H1004L1019 777H581L596 761ZM581 779H1019L1036 795H564L581 779ZM564 797H1036L1053 813H547L564 797ZM547 815H1053L1070 831H530L547 815Z"/>
+    <path d="M80 821H529M1071 821H1520M65 832H152M186 832H529M1071 832H1415M1448 832H1535"/>
+
+    <!-- Fine cloud outlines echo the reference without adding scenery or people. -->
+    <use href="#cloud" transform="translate(117 257) scale(.95)" opacity=".65"/>
+    <use href="#cloud" transform="translate(363 202) scale(1.08)" opacity=".65"/>
+    <use href="#cloud" transform="translate(1109 205) scale(1.07)" opacity=".65"/>
+    <path d="M280 195H356M293 185C297 174 310 170 319 177 327 162 350 168 351 182M1262 165H1341M1275 155C1277 145 1290 139 1301 144 1304 130 1329 129 1333 151M1395 295C1402 279 1423 276 1435 287 1448 272 1472 285 1471 300M1387 307H1483" opacity=".6"/>
+  </g>
+</svg>
