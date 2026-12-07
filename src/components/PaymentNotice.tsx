@@ -16,7 +16,7 @@ export default function PaymentNotice() {
               View the bank details and refund policy, then submit your receipt.
             </p>
             <p className="text-base font-semibold leading-relaxed text-[var(--ui-heading)]">
-              First installment deadline: <time dateTime={PAYMENT.firstInstallmentDeadline}>{PAYMENT.firstInstallmentDeadlineLabel}</time>.
+              First installment deadline extended to <time dateTime={PAYMENT.firstInstallmentDeadline}>{PAYMENT.firstInstallmentDeadlineLabel}</time>.
             </p>
           </div>
           <Link href="/payments" className="gold-btn inline-flex min-h-12 items-center justify-center gap-2 rounded-xl px-5 py-3 text-base">

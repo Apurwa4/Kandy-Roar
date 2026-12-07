@@ -1,7 +1,7 @@
 export const PAYMENT = {
   firstInstallment: 3000,
-  firstInstallmentDeadline: "2026-12-06T23:59:00+05:30",
-  firstInstallmentDeadlineLabel: "6 December 2026 at 11:59 PM",
+  firstInstallmentDeadline: "2026-12-09T23:59:00+05:30",
+  firstInstallmentDeadlineLabel: "9 December 2026 at 11:59 PM",
   estimatedMinimum: 5000,
   estimatedMaximum: 7000,
   accountName: "P D HATHTHOTUWA",

@@ -95,7 +95,7 @@ export default function PaymentPortal() {
           <p className="text-sm font-semibold uppercase tracking-widest text-[var(--ui-accent)]">First installment</p>
           <p className="mt-3 font-heading text-3xl font-bold text-[var(--ui-heading)]">LKR {PAYMENT.firstInstallment.toLocaleString("en-US")}</p>
           <p className="mt-4 rounded-xl border border-[var(--ui-accent)]/40 bg-[var(--ui-canvas)]/40 p-3 text-base font-semibold leading-relaxed text-[var(--ui-heading)]">
-            Payment deadline: <time dateTime={PAYMENT.firstInstallmentDeadline}>{PAYMENT.firstInstallmentDeadlineLabel}</time>.
+            Payment deadline extended to <time dateTime={PAYMENT.firstInstallmentDeadline}>{PAYMENT.firstInstallmentDeadlineLabel}</time>.
           </p>
           <p className="mt-3 text-base leading-relaxed text-[var(--ui-text)]/75">This installment counts toward your portion of the delegate fee. Submit the receipt below after making the transfer.</p>
         </div>
