@@ -15,9 +15,6 @@ export default function PaymentNotice() {
               {" "}The entity is covering a portion of your delegate fee, so your contribution is estimated at LKR 5,000–7,000, pending venue confirmation.
               View the bank details and refund policy, then submit your receipt.
             </p>
-            <p className="text-base font-semibold leading-relaxed text-[var(--ui-heading)]">
-              First installment deadline extended to <time dateTime={PAYMENT.firstInstallmentDeadline}>{PAYMENT.firstInstallmentDeadlineLabel}</time>.
-            </p>
           </div>
           <Link href="/payments" className="gold-btn inline-flex min-h-12 items-center justify-center gap-2 rounded-xl px-5 py-3 text-base">
             <ReceiptText aria-hidden="true" className="h-5 w-5" /> Payment details & receipt
